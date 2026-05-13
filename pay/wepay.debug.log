@@ -1,0 +1,384 @@
+[2025-06-25 17:07:27] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750851447","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"A1E955F5A62ADA739060630B61914A22"}
+[2025-06-25 17:07:38] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750851458","amount":"5000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"2E026E148B53562E0D004B683A891AB2"}
+[2025-06-25 17:07:39] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750851459","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"725EEF7903B1EE6EAF8EAE4D71FA849C"}
+[2025-06-25 17:07:55] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750851475","amount":"30000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"3146530FD5E59E01885CDDD7BA2AB63B"}
+[2025-06-25 17:08:11] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750851491","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"7BD45F56BA9CDB1B33CEE9F417416FC6"}
+[2025-06-25 17:08:35] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750851515","amount":"500.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"932386CCB629E5B6510EA24ED43D8654"}
+[2025-06-25 17:09:02] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750851542","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"BAB66AB9D668067B110507CF5DBC727B"}
+[2025-06-25 17:10:39] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750851639","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"C1432F1D536E7A69E9D517B26F0FE7F7"}
+[2025-06-25 17:10:50] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750851650","amount":"110.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"C3F05D2A8146DD0D63A191914362B890"}
+[2025-06-25 17:10:59] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750851659","amount":"500.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"9B362EC29DA8A37A96578D48BCC68741"}
+[2025-06-25 17:11:17] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750851677","amount":"500.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"B7F1C257492BEAEF683080972F8D9337"}
+[2025-06-25 17:12:11] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750851731","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"C618EABD09299DB976F0B1A77C232321"}
+[2025-06-25 17:12:29] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750851749","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"484C45C5DDAF4B02F9CA9060D0C6691E"}
+[2025-06-25 17:16:03] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750851963","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"881842FAE21F46C56EF7D4908012F6AB"}
+[2025-06-25 17:16:42] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750852002","amount":"30000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"42577EF7FB4245164C7A3B3BAB78A876"}
+[2025-06-25 17:40:53] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750853453","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"100E09813BF087684071464FFF8BA5AC"}
+[2025-06-25 17:40:58] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750853458","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"6F7666F2011CDADA8AE7B0992CC85FF0"}
+[2025-06-25 17:40:59] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750853459","amount":"110.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"DED650B11310B575BC4719FB0B8A3010"}
+[2025-06-25 17:41:41] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750853501","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"709508E3317B84918287824E93BD8179"}
+[2025-06-25 19:09:18] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750858758","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"AA30508C31B127393004E44B8618CDFA"}
+[2025-06-25 19:09:30] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750858770","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"ECC106CD515E0C6E49CAC058288119B5"}
+[2025-06-25 19:10:20] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750858820","amount":"110.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"E49BBA84631106C1DD32257EE63F403B"}
+[2025-06-25 19:21:21] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750859481","amount":"500.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"6F5DE086DAB4B7CB823CE4DBC4668C35"}
+[2025-06-26 23:32:45] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750960965","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"3010997D4F139F9419D1A96EFF7AF4D0"}
+[2025-06-26 23:33:09] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750960989","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"1AC3ABA2766D2788D1C08823B7DB3C40"}
+[2025-06-26 23:33:12] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1750960992","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"75177C6A8B4B57501A1D85BBB777E91E"}
+[2025-06-29 00:30:08] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751137208","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"4BC687EBB7236375BB00FC6A6A993070"}
+[2025-06-29 16:37:18] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751195238","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"9F8AA44AB560947C59F040B737ECA1C6"}
+[2025-06-29 16:37:18] NovaPay error response: {
+    "code": 403,
+    "data": null,
+    "msg": "IP: 147.93.73.201 not allowed"
+}
+[2025-06-30 23:13:09] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751305389","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"6B173BC6AE8BB6D0ECE38A7B43A46C3D"}
+[2025-06-30 23:13:09] NovaPay error response: {
+    "code": 403,
+    "data": null,
+    "msg": "IP: 82.25.107.219 not allowed"
+}
+[2025-07-01 10:58:22] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751347702","amount":"500.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"F94AAF1893789A460BE6F958C4D48D20"}
+[2025-07-01 10:58:23] NovaPay error response: {
+    "code": 403,
+    "data": null,
+    "msg": "IP: 82.25.107.219 not allowed"
+}
+[2025-07-01 22:25:03] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751388903","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"9D688C9B66BDD2384CE6182009C50D7E"}
+[2025-07-01 22:25:04] NovaPay error response: {
+    "code": 403,
+    "data": null,
+    "msg": "IP: 82.25.107.219 not allowed"
+}
+[2025-07-01 22:35:42] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751389542","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"8F727FBB6FE3D22D77BF8A38CBC32EDD"}
+[2025-07-01 22:35:43] NovaPay error response: {
+    "code": 403,
+    "data": null,
+    "msg": "IP: 82.25.107.219 not allowed"
+}
+[2025-07-01 22:35:48] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751389548","amount":"500.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"CE5BD9EA120C277C512EE3267A99565B"}
+[2025-07-01 22:35:49] NovaPay error response: {
+    "code": 403,
+    "data": null,
+    "msg": "IP: 82.25.107.219 not allowed"
+}
+[2025-07-02 14:21:15] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751446275","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"FBC598FA6672312071CD93F8C595F67A"}
+[2025-07-02 14:21:28] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751446288","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"A51C3DF95CA594AA2BAA7E2FCE7BEAE7"}
+[2025-07-02 15:54:05] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751451845","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"BED75CCA325ED69C68C15EE007DE6674"}
+[2025-07-02 15:54:11] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751451851","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"509B9AEF0DC5FD90659A54737380979A"}
+[2025-07-02 15:54:54] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751451894","amount":"500.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"C326FA626A4A39FBF907BCECB362A519"}
+[2025-07-02 16:13:44] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751453024","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"36E9D81A0D2D2321C59D376B54FB3A6B"}
+[2025-07-02 21:49:37] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751473177","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"04BA0A4FCC3352A036EB239D3AB7A739"}
+[2025-07-03 13:56:51] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751531211","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"E1234C8F4794D8C62108E85069F2B9E2"}
+[2025-07-03 22:35:02] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751562302","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"65B57E2961925E30A5484A8F637C645A"}
+[2025-07-03 23:48:04] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751566684","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"E034D3AC138140297CE1ED413EBBFDEF"}
+[2025-07-03 23:48:04] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751566684","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"E034D3AC138140297CE1ED413EBBFDEF"}
+[2025-07-03 23:48:05] NovaPay error response: {
+    "code": 0,
+    "data": null,
+    "msg": "数据库操作失败"
+}
+[2025-07-03 23:48:07] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751566687","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"5AA8EFD5A2CDB191ED00CA5475488AAD"}
+[2025-07-04 00:12:48] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751568168","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"30E8DA63B983EC5878ACBE5C69EEC2A3"}
+[2025-07-04 16:34:32] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751627072","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"0D3CEE583DB0F51A32D34B9044D0097A"}
+[2025-07-04 17:41:04] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751631064","amount":"500.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"67D6CD335D8672D43787ACA977898982"}
+[2025-07-04 17:43:19] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751631199","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"F0F509BC7E407290616CE9197877335D"}
+[2025-07-04 18:26:33] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751633793","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"C4D3FBC2478493D4990FCA9B04E2EA89"}
+[2025-07-04 20:35:10] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751641510","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"C6385D907C02DF243E231018AF7889A5"}
+[2025-07-05 10:44:46] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751692486","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"5924750756C70FB01B9A886165C120AA"}
+[2025-07-05 10:45:00] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751692500","amount":"1000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"54C45B929CAE484AA3D83FA7FD743159"}
+[2025-07-06 13:47:29] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751789849","amount":"1000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"7F41D52DF245D5A168B43F3AB61881B7"}
+[2025-07-06 14:02:58] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751790778","amount":"1000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"3ADA9C985687CFBDA3803407169AADFF"}
+[2025-07-06 15:28:16] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751795896","amount":"1000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"BDA9B5CB20D1C748866F29A1425273FC"}
+[2025-07-08 22:53:57] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751995437","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"4D9E9115B7828A2940E2AB6FF7792D0D"}
+[2025-07-08 23:38:19] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751998099","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"2D7A2CA9FFD000AA30C6193240680CAD"}
+[2025-07-08 23:39:02] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751998142","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"F5A08E956D2F5C709B45CE4F750E9299"}
+[2025-07-08 23:41:14] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1751998274","amount":"1000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"3A4C1F130650541B14F93971A0A9B9D6"}
+[2025-07-09 12:17:10] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752043630","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"B40B58D5F19E7DD66C98065FBBECB26E"}
+[2025-07-09 12:17:15] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752043635","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"01645CD5A3FEE874230B6763BB164CC9"}
+[2025-07-09 12:17:17] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752043637","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"02BD796AC98D8E34464DD150CACED578"}
+[2025-07-10 12:31:35] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752130895","amount":"500.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"C150F75E03AD0A93B7450DA6DAF75915"}
+[2025-07-10 12:31:47] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752130907","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"CAF7213C0CEE9002D480B9E83EC19337"}
+[2025-07-10 12:32:47] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752130967","amount":"500.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"FF9EDB8817BEB4A3F6785F35C9EA2CB5"}
+[2025-07-10 18:52:21] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752153741","amount":"5000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"902B98F5998A447B7BD4A81E7B2CD608"}
+[2025-07-11 06:57:16] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752197236","amount":"500.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"F66869C454748F7039C56FDEDE318689"}
+[2025-07-11 06:57:57] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752197277","amount":"50000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"6BAD337D38BBE13E442B1DFCA7B24F60"}
+[2025-07-11 13:20:30] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752220230","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"44DF2BEA2C495EDB258AF373F845BEF9"}
+[2025-07-11 13:20:32] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752220232","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"96396DBF2125B6D85FE03DB335BEC072"}
+[2025-07-11 22:24:16] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752252856","amount":"200.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"1AD8A1F8B3B6AFA83997A7D9E5B0D969"}
+[2025-07-12 07:59:54] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752287394","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"2235472DECB1F198AE67D8043EA0B88C"}
+[2025-07-12 07:59:55] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-12 07:59:59] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752287399","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"2117AF56C6640D247273AD0C3D53CD91"}
+[2025-07-12 08:00:00] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-12 10:48:24] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752297504","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"2D0CA5A773FDA2BF3D47E57101997157"}
+[2025-07-12 10:48:24] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-12 10:48:27] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752297507","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"0F4DB00BE5767463DB55BA3790644A15"}
+[2025-07-12 10:48:27] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-12 10:53:22] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752297802","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"527431D14DAF6B4A575DD95513A22F19"}
+[2025-07-12 10:53:22] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-12 10:54:39] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752297879","amount":"5000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"DB9152D40E2BA01EAC1F6E0A56699191"}
+[2025-07-12 10:54:39] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-12 10:56:41] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752298001","amount":"1000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"EA67C9B96FD4C2113E19EE46D6C4C0AD"}
+[2025-07-12 10:56:42] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-12 10:58:02] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752298082","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"2D9CB50061EEBE7555675BBF447D19C3"}
+[2025-07-12 10:58:02] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-12 10:58:03] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752298083","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"57A37CFC55F9012635378893CF5105D0"}
+[2025-07-12 10:58:03] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-12 11:07:41] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752298661","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"B433824F0B474A2BA8BB4C99A5B783E2"}
+[2025-07-12 11:07:42] NovaPay error response: {
+    "code": 0,
+    "data": null,
+    "msg": "数据库操作失败"
+}
+[2025-07-12 12:19:58] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752302998","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"7EF267BAD79C49C30E5715F4A62D8FDD"}
+[2025-07-12 12:19:59] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-12 18:42:45] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752325965","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"EA399237B7E86D66562A66E3DC1BB297"}
+[2025-07-12 18:42:45] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-12 18:42:47] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752325967","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"2BB6EBE108A4AFD8D03266B1A9062FD9"}
+[2025-07-12 18:42:48] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-12 22:51:02] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752340862","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"66B09375330CFB3536ABD9865DC062C1"}
+[2025-07-12 22:51:03] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-12 23:48:01] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752344281","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"7A23D12C93551D756E38D5C34FC5CCCC"}
+[2025-07-12 23:48:02] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 00:18:27] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752346107","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"57729B9F57D4FB2652E5303A2D375E64"}
+[2025-07-13 00:18:27] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 00:18:38] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752346118","amount":"5000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"1132740E17C53848D9F0133952195F1B"}
+[2025-07-13 00:18:38] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 00:19:10] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752346150","amount":"5000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"0375D630B2D17E93214FCD4B2F5261A4"}
+[2025-07-13 00:19:11] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 00:21:26] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752346286","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"D89CBAE9BD24A4E5EF7230CEEE2DF5D6"}
+[2025-07-13 00:21:26] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 00:21:31] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752346291","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"7EBBB20B1B918551D10EDEBC5528F385"}
+[2025-07-13 00:21:32] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 00:21:55] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752346315","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"E08DF10BDB32C960E57D45A11773DFD3"}
+[2025-07-13 00:21:55] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 06:27:06] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752368226","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"B9F492CDFEC9A82DCCD5AB6702D6AF0E"}
+[2025-07-13 06:27:07] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 06:27:08] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752368228","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"DFA1F47A82174AEB1E3F0CE9A094002C"}
+[2025-07-13 06:27:09] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 11:02:31] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752384751","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"82B20249EAC27C7E4EFE927D09889F89"}
+[2025-07-13 11:02:31] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 11:02:35] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752384755","amount":"1000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"1F8BD3499162C1C2CE15F562C147F95B"}
+[2025-07-13 11:02:35] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 11:02:39] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752384759","amount":"110.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"65CDE9428846B6ED610B6B85D7C2D8A7"}
+[2025-07-13 11:02:39] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 11:02:43] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752384763","amount":"50000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"5B311D14251DB1EEAFE0356EAC2DC6D8"}
+[2025-07-13 11:02:43] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 11:02:51] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752384771","amount":"1000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"41B72692AA54EC05224795678C9FCDD4"}
+[2025-07-13 11:02:52] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 11:02:55] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752384775","amount":"30000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"2423899DA9451CC41634B264E0ADD473"}
+[2025-07-13 11:02:55] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 11:02:58] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752384778","amount":"10000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"C1A0C7AD6B444FBB2B2E9E7EFE964D6D"}
+[2025-07-13 11:02:59] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 17:30:31] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752408031","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"E4C61B63117D5B14B590DD0743A3C34C"}
+[2025-07-13 17:30:32] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 17:30:37] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752408037","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"68CFD661F5CA466FC6081863BA92C922"}
+[2025-07-13 17:30:37] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 18:02:09] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752409929","amount":"500.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"909E05DEBD6DAC095055F162B87EF641"}
+[2025-07-13 18:02:10] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 18:02:39] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752409959","amount":"500.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"5C7855ABEE7F868867EB723A40DD2985"}
+[2025-07-13 18:02:39] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 20:54:10] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752420250","amount":"500.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"16AB2F34BF3244FCA55188EFB2122005"}
+[2025-07-13 20:54:11] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-13 20:54:29] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752420269","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"51290913943DDE948B39444E6336DBD7"}
+[2025-07-13 20:54:29] NovaPay error response: {
+    "code": 503,
+    "data": null,
+    "msg": "Service Unavailable!"
+}
+[2025-07-14 07:56:05] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752459965","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"3C99F866A85CD68652D9AE2B426F339F"}
+[2025-07-14 07:56:08] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752459968","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"806F9F2F80567C12090D577D3F508BC4"}
+[2025-07-14 07:56:13] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752459973","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"72B7E27CD24B7C3172531AC8046A09B7"}
+[2025-07-14 07:56:17] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752459977","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"615F8B6E1442399013194D44F996CC69"}
+[2025-07-14 07:56:22] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752459982","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"C935E8BD135517586DE9153ADA111DA9"}
+[2025-07-14 07:56:29] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752459989","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"A67BEF650305F67301ADC85DB7A49931"}
+[2025-07-14 07:56:34] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752459994","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"B780EDC6CD47A9ED2D673D690AEDA37B"}
+[2025-07-14 10:17:09] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752468429","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"6493B237CBD6E9215B6D995625E74A34"}
+[2025-07-14 10:17:15] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752468435","amount":"20000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"F241018AC68E04A525A62BB8CBEF8D70"}
+[2025-07-14 10:18:42] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752468522","amount":"30000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"342F74E9080D0241030592F3F1F2A533"}
+[2025-07-14 15:03:24] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752485604","amount":"5000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"5D5A09BEF202BA65F90BCE88D8450849"}
+[2025-07-14 20:53:25] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752506605","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"CACBEE5E7D9ADFA7E1AF32402565EFB6"}
+[2025-07-15 00:06:49] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752518209","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"C20A11644777EFDA1887120B6E1F199E"}
+[2025-07-15 11:29:06] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752559146","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"F30FC0F5620E83AD2B05212525C36B7D"}
+[2025-07-15 11:29:13] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752559153","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"F252157F5B34F4C8D53F3EAB9F548777"}
+[2025-07-15 15:40:30] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752574230","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"1CA4DE9D74C5670B0DC76A97D3027A70"}
+[2025-07-15 15:44:01] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752574441","amount":"100.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"252E9DE6A700AFF7FBF5D20EC3411040"}
+[2025-07-15 15:45:21] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752574521","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"50F8084DE763A674BA7BBCD04B2ABF59"}
+[2025-07-15 18:23:14] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752583994","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"959F477CB5DB1274486D5E580DADF24F"}
+[2025-07-15 19:16:23] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752587183","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"75483BB4073293E037873DC059A53B88"}
+[2025-07-15 20:30:40] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752591640","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"8405EC33B22B0FEC8CF16282631FAB6C"}
+[2025-07-15 22:23:17] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752598397","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"93741F3BAD18FA0C0D1853715A730352"}
+[2025-07-15 22:24:33] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752598473","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"94F9BAACED1B2CA16E72CB1FEB4BDF69"}
+[2025-07-15 22:27:33] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752598653","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"72AEF9E70D0FBEAD0AE5E2D1BAEC3962"}
+[2025-07-15 22:29:09] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752598749","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"225D8F121557F67B97D59D3297130D56"}
+[2025-07-15 22:30:55] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752598855","amount":"1000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"D3A1C57BE51310D82952A75A6CF23894"}
+[2025-07-15 22:31:58] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752598918","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"0071627AAA210616E864979984C8E1D1"}
+[2025-07-15 22:46:23] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752599783","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"513C36BC83FA4FC7C6E0A4A7CD3F45ED"}
+[2025-07-15 22:46:26] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752599786","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"D2C3E1B1563CA71544B497E857BBA895"}
+[2025-07-15 23:12:53] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752601373","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"0FE67FCC4F2A7958D645FEA6DD5AEECD"}
+[2025-07-15 23:42:47] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752603167","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"8BE0FC90FF93D5D2A06B1AD51128C843"}
+[2025-07-16 00:03:07] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752604387","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"307E0713BF85BCA41086010BE19A7E4F"}
+[2025-07-16 00:03:17] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752604397","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"DA6CB65C3BDBEBC254A20B481FD44440"}
+[2025-07-16 00:04:20] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752604460","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"06C3774DACC050EBE453BEBCE171407C"}
+[2025-07-16 00:04:23] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752604463","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"AB67BD12BE71FD72E5821A3166035CBF"}
+[2025-07-16 00:04:52] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752604492","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"1207A523C0E61DA82385F8002CCC436C"}
+[2025-07-16 00:04:54] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752604494","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"3A7F2C3DF0B4F9094DF5063A5648BD21"}
+[2025-07-16 00:04:57] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752604497","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"2636B22FEB2C79D585C20DC62C1DDE33"}
+[2025-07-16 00:04:57] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752604497","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"2636B22FEB2C79D585C20DC62C1DDE33"}
+[2025-07-16 00:04:58] NovaPay error response: {
+    "code": 0,
+    "data": null,
+    "msg": "数据库操作失败"
+}
+[2025-07-16 00:05:00] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752604500","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"BFE9C3B62EBDAF937A9C27CF72B291B8"}
+[2025-07-16 00:23:17] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752605597","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"7003FA1623555A141C00BB9FD67ECD8E"}
+[2025-07-16 09:57:58] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752640078","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"0D5C8A03F469E11534E4C657DAB83782"}
+[2025-07-16 11:49:34] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752646774","amount":"1000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"D674A6C34C66BFA2CE7C47089C001350"}
+[2025-07-16 13:30:51] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752652851","amount":"1000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"8C0AB89CBEE42228DA7F38E36B401076"}
+[2025-07-16 13:47:41] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752653861","amount":"3000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"55E5FFEFF635CB5B6E5B13B5F8EB6C13"}
+[2025-07-16 14:27:33] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752656253","amount":"1000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"88DD9D14C5587A88C2F151F0A51E76DA"}
+[2025-07-16 19:58:32] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752676112","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"64EB3E36ABB0D402959D97238A56AE05"}
+[2025-07-16 19:58:35] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752676115","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"A9A6720156E9F0432666260462813FB9"}
+[2025-07-16 23:19:11] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752688151","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"F0CDF79DD9C0E55DB50F1C7C0A89E1F7"}
+[2025-07-17 10:12:15] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752727335","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"32CEA2351C4F16DC0DDACB74F7C1BF54"}
+[2025-07-17 11:01:49] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752730309","amount":"5000.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"B737D2007ACFFABBCC4ECC044B14AABF"}
+[2025-07-17 11:02:05] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752730325","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"5B92BDE036534DEF21D5D3FA58B458ED"}
+[2025-07-17 11:40:12] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752732612","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"7F6DA7FAD5C60B04A6F22F9C32C1E7DE"}
+[2025-07-17 11:40:14] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752732614","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"9C4C4E51245E625BBAF027C07350D267"}
+[2025-07-17 11:41:12] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752732672","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"70F6CA4D0E8B8DF5F17CF642840ABC55"}
+[2025-07-17 14:49:13] NovaPay deposit payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYIN1752743953","amount":"300.00","callbackUrl":"https:\/\/bet444.top\/pay\/NovaPay_Webhook.php","name":"bet444.top","phone":"+911234567890","email":"admin@bet444.top","sign":"717777C1293E951F3C5583B27057BE0E"}

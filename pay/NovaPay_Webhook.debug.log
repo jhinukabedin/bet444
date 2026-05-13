@@ -1,0 +1,125 @@
+[2025-07-04 18:27:35] Raw input: {"orderId":"PAYIN1751633793","amount":"100.00","commission":"6.00","status":"success","utr":"992024036010","sign":"7B426AFEE451E595C671F3F07C5DF122"}
+[2025-07-04 18:27:35] Raw status value: ['success'], normalized: 'success'
+[2025-07-04 18:27:35] >>> Entering success block for order PAYIN1751633793
+[2025-07-04 18:27:35] Running SELECT: 
+        SELECT motta, balakedara
+          FROM thevani
+         WHERE ullekha = 'PAYIN1751633793'
+           AND sthiti    = '0'
+    
+[2025-07-04 18:27:35] SELECT returned 1 row(s)
+[2025-07-04 18:27:35] Fetched row: {"motta":"100.00","balakedara":"84134"}
+[2025-07-04 18:27:35] Running UPDATE1: 
+            UPDATE shonu_kaichila
+               SET motta = ROUND(motta + '100.00', 2)
+             WHERE balakedara = '84134'
+        
+[2025-07-04 18:27:35] UPDATE1 affected 1 row(s)
+[2025-07-04 18:27:35] Running UPDATE2: 
+            UPDATE thevani
+               SET sthiti = '1'
+             WHERE ullekha = 'PAYIN1751633793'
+        
+[2025-07-04 18:27:35] UPDATE2 affected 1 row(s)
+[2025-07-04 18:27:35] Signature: got 7B426AFEE451E595C671F3F07C5DF122, expected 7B426AFEE451E595C671F3F07C5DF122
+[2025-07-04 18:27:35] echo success
+[2025-07-04 20:35:52] Raw input: {"orderId":"PAYIN1751641510","amount":"300.00","commission":"18.00","status":"success","utr":"800893074837","sign":"CACE6206AC35B7F32E27265FDAA6853B"}
+[2025-07-04 20:35:52] Raw status value: ['success'], normalized: 'success'
+[2025-07-04 20:35:52] >>> Entering success block for order PAYIN1751641510
+[2025-07-04 20:35:52] Running SELECT: 
+        SELECT motta, balakedara
+          FROM thevani
+         WHERE ullekha = 'PAYIN1751641510'
+           AND sthiti    = '0'
+    
+[2025-07-04 20:35:52] SELECT returned 1 row(s)
+[2025-07-04 20:35:52] Fetched row: {"motta":"300.00","balakedara":"84135"}
+[2025-07-04 20:35:52] Running UPDATE1: 
+            UPDATE shonu_kaichila
+               SET motta = ROUND(motta + '300.00', 2)
+             WHERE balakedara = '84135'
+        
+[2025-07-04 20:35:52] UPDATE1 affected 1 row(s)
+[2025-07-04 20:35:52] Running UPDATE2: 
+            UPDATE thevani
+               SET sthiti = '1'
+             WHERE ullekha = 'PAYIN1751641510'
+        
+[2025-07-04 20:35:52] UPDATE2 affected 1 row(s)
+[2025-07-04 20:35:52] Signature: got CACE6206AC35B7F32E27265FDAA6853B, expected CACE6206AC35B7F32E27265FDAA6853B
+[2025-07-04 20:35:52] echo success
+[2025-07-11 22:24:47] Raw input: {"orderId":"PAYIN1752252856","amount":"200.00","commission":"12.00","status":"success","utr":"352261361825","sign":"D50818C28E6AEC23BD35F8B5F0C9FEE7"}
+[2025-07-11 22:24:47] Raw status value: ['success'], normalized: 'success'
+[2025-07-11 22:24:47] >>> Entering success block for order PAYIN1752252856
+[2025-07-11 22:24:47] Running SELECT: 
+        SELECT motta, balakedara
+          FROM thevani
+         WHERE ullekha = 'PAYIN1752252856'
+           AND sthiti    = '0'
+    
+[2025-07-11 22:24:47] SELECT returned 1 row(s)
+[2025-07-11 22:24:47] Fetched row: {"motta":"200.00","balakedara":"84142"}
+[2025-07-11 22:24:47] Running UPDATE1: 
+            UPDATE shonu_kaichila
+               SET motta = ROUND(motta + '200.00', 2)
+             WHERE balakedara = '84142'
+        
+[2025-07-11 22:24:47] UPDATE1 affected 1 row(s)
+[2025-07-11 22:24:47] Running UPDATE2: 
+            UPDATE thevani
+               SET sthiti = '1'
+             WHERE ullekha = 'PAYIN1752252856'
+        
+[2025-07-11 22:24:47] UPDATE2 affected 1 row(s)
+[2025-07-11 22:24:47] Signature: got D50818C28E6AEC23BD35F8B5F0C9FEE7, expected D50818C28E6AEC23BD35F8B5F0C9FEE7
+[2025-07-11 22:24:47] echo success
+[2025-07-16 23:19:38] Raw input: {"orderId":"PAYIN1752688151","amount":"300.00","commission":"18.00","status":"success","utr":"226558682193","sign":"1FF2DBE14336301381C7C22A850C2AAA"}
+[2025-07-16 23:19:38] Raw status value: ['success'], normalized: 'success'
+[2025-07-16 23:19:38] >>> Entering success block for order PAYIN1752688151
+[2025-07-16 23:19:38] Running SELECT: 
+        SELECT motta, balakedara
+          FROM thevani
+         WHERE ullekha = 'PAYIN1752688151'
+           AND sthiti    = '0'
+    
+[2025-07-16 23:19:38] SELECT returned 1 row(s)
+[2025-07-16 23:19:38] Fetched row: {"motta":"300.00","balakedara":"84148"}
+[2025-07-16 23:19:38] Running UPDATE1: 
+            UPDATE shonu_kaichila
+               SET motta = ROUND(motta + '300.00', 2)
+             WHERE balakedara = '84148'
+        
+[2025-07-16 23:19:38] UPDATE1 affected 1 row(s)
+[2025-07-16 23:19:38] Running UPDATE2: 
+            UPDATE thevani
+               SET sthiti = '1'
+             WHERE ullekha = 'PAYIN1752688151'
+        
+[2025-07-16 23:19:38] UPDATE2 affected 1 row(s)
+[2025-07-16 23:19:38] Signature: got 1FF2DBE14336301381C7C22A850C2AAA, expected 1FF2DBE14336301381C7C22A850C2AAA
+[2025-07-16 23:19:38] echo success
+[2025-07-17 11:41:44] Raw input: {"orderId":"PAYIN1752732672","amount":"300.00","commission":"18.00","status":"success","utr":"386671501037","sign":"50ECA31ADB7BEDEB04FAAFC84113929B"}
+[2025-07-17 11:41:44] Raw status value: ['success'], normalized: 'success'
+[2025-07-17 11:41:44] >>> Entering success block for order PAYIN1752732672
+[2025-07-17 11:41:44] Running SELECT: 
+        SELECT motta, balakedara
+          FROM thevani
+         WHERE ullekha = 'PAYIN1752732672'
+           AND sthiti    = '0'
+    
+[2025-07-17 11:41:44] SELECT returned 1 row(s)
+[2025-07-17 11:41:44] Fetched row: {"motta":"300.00","balakedara":"84155"}
+[2025-07-17 11:41:44] Running UPDATE1: 
+            UPDATE shonu_kaichila
+               SET motta = ROUND(motta + '300.00', 2)
+             WHERE balakedara = '84155'
+        
+[2025-07-17 11:41:44] UPDATE1 affected 1 row(s)
+[2025-07-17 11:41:44] Running UPDATE2: 
+            UPDATE thevani
+               SET sthiti = '1'
+             WHERE ullekha = 'PAYIN1752732672'
+        
+[2025-07-17 11:41:44] UPDATE2 affected 1 row(s)
+[2025-07-17 11:41:44] Signature: got 50ECA31ADB7BEDEB04FAAFC84113929B, expected 50ECA31ADB7BEDEB04FAAFC84113929B
+[2025-07-17 11:41:44] echo success

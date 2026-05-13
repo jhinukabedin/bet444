@@ -1,0 +1,17 @@
+RewriteEngine On
+
+# ✅ 1. Redirect uppercase URLs to lowercase (SEO + consistency)
+RewriteMap lc int:tolower
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule (.*) ${lc:$1} [R=301,L]
+
+# ✅ 2. If URL starts with 'f' or 'F' and is not a real file/folder, send to Bet 444.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_URI} ^/f [NC]
+RewriteRule ^.*$ /Bet 444.php [L]
+
+# ✅ 3. Catch-all fallback: If nothing matches and not a file/folder, redirect to Bet 444.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^.*$ /Bet 444.php [L]

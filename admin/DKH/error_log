@@ -1,0 +1,22 @@
+[17-Jun-2025 18:08:51 Asia/Karachi] PHP Notice:  Undefined variable: commission_direct in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 250
+[17-Jun-2025 18:08:51 Asia/Karachi] PHP Notice:  Undefined variable: commission_team in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 250
+[17-Jun-2025 18:08:51 Asia/Karachi] PHP Notice:  Undefined index: balakedara in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 276
+[17-Jun-2025 18:08:51 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 277
+[17-Jun-2025 18:08:51 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 278
+[17-Jun-2025 18:08:51 Asia/Karachi] PHP Notice:  Undefined index: motta in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 281
+[17-Jun-2025 18:08:51 Asia/Karachi] PHP Notice:  Undefined index: status in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 282
+[17-Jun-2025 18:08:51 Asia/Karachi] PHP Notice:  Undefined variable: commission_direct in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 424
+[17-Jun-2025 18:08:51 Asia/Karachi] PHP Notice:  Undefined variable: commission_team in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 428
+[17-Jun-2025 18:08:51 Asia/Karachi] PHP Notice:  Undefined variable: total_deposit in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 431
+[17-Jun-2025 18:08:51 Asia/Karachi] PHP Notice:  Undefined variable: total_deposit in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 443
+[17-Jun-2025 18:09:24 Asia/Karachi] PHP Notice:  Undefined variable: commission_direct in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 250
+[17-Jun-2025 18:09:24 Asia/Karachi] PHP Notice:  Undefined variable: commission_team in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 250
+[17-Jun-2025 18:09:24 Asia/Karachi] PHP Notice:  Undefined index: balakedara in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 276
+[17-Jun-2025 18:09:24 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 277
+[17-Jun-2025 18:09:24 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 278
+[17-Jun-2025 18:09:24 Asia/Karachi] PHP Notice:  Undefined index: motta in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 281
+[17-Jun-2025 18:09:24 Asia/Karachi] PHP Notice:  Undefined index: status in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 282
+[17-Jun-2025 18:09:24 Asia/Karachi] PHP Notice:  Undefined variable: commission_direct in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 424
+[17-Jun-2025 18:09:24 Asia/Karachi] PHP Notice:  Undefined variable: commission_team in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 428
+[17-Jun-2025 18:09:24 Asia/Karachi] PHP Notice:  Undefined variable: total_deposit in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 431
+[17-Jun-2025 18:09:24 Asia/Karachi] PHP Notice:  Undefined variable: total_deposit in /home/xbetsite/public_html/admin/DKH/kacha_chitha_of_user.php on line 443

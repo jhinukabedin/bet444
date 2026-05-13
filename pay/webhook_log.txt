@@ -1,0 +1,22 @@
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+{"status":"SUCCESS","type":"PAYIN","order_id":"Bet 44476269","customer_mobile":"919235923454","amount":"100","currency_code":"INR","udf1":"739906","udf2":"NA","udf3":"NA","udf4":"NA","udf5":"NA","time":"1748807162"}
+{"status":"SUCCESS","type":"PAYIN","order_id":"ORD174883168343032256631","customer_mobile":"8262898921","amount":"500","currency_code":"INR","udf1":"CustomData1","udf2":"CustomData2","udf3":"CustomData3","udf4":"CustomData4","udf5":"CustomData5","time":"1748831763"}
+[]
+[]
+[]
+[]
+{"status":"SUCCESS","type":"PAYIN","order_id":"Bet 44457036","customer_mobile":"919978535115","amount":"100","currency_code":"INR","udf1":"746919","udf2":"NA","udf3":"NA","udf4":"NA","udf5":"NA","time":"1748965383"}
+{"status":"SUCCESS","type":"PAYIN","order_id":"Bet 44462652","customer_mobile":"918262898921","amount":"100","currency_code":"INR","udf1":"746584","udf2":"NA","udf3":"NA","udf4":"NA","udf5":"NA","time":"1749110403"}
+{"status":"SUCCESS","type":"PAYIN","order_id":"Bet 44493579","customer_mobile":"917743829595","amount":"100","currency_code":"INR","udf1":"746936","udf2":"NA","udf3":"NA","udf4":"NA","udf5":"NA","time":"1749376982"}
+[]

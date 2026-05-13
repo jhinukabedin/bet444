@@ -1,0 +1,144 @@
+[10-Feb-2025 09:33:36 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 12
+[10-Feb-2025 09:33:36 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 13
+[10-Feb-2025 09:41:13 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 12
+[10-Feb-2025 09:41:13 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 13
+[10-Feb-2025 09:41:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'amount_deposit' in 'field list' in /home/royalgames/public_html/contact/fetch_issues.php:26
+Stack trace:
+#0 /home/royalgames/public_html/contact/fetch_issues.php(26): mysqli->prepare('SELECT id, issu...')
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/fetch_issues.php on line 26
+[10-Feb-2025 09:41:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'account' in 'field list' in /home/royalgames/public_html/contact/submit_issue.php:88
+Stack trace:
+#0 /home/royalgames/public_html/contact/submit_issue.php(88): mysqli->query('INSERT INTO iss...')
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/submit_issue.php on line 88
+[10-Feb-2025 09:42:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`star561_in`.`issues`, CONSTRAINT `issues_ibfk_1` FOREIGN KEY (`account_id`) REFERENCES `users` (`account_id`) ON DELETE CASCADE) in /home/royalgames/public_html/contact/submit_issue.php:25
+Stack trace:
+#0 /home/royalgames/public_html/contact/submit_issue.php(25): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/submit_issue.php on line 25
+[10-Feb-2025 09:42:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`star561_in`.`issues`, CONSTRAINT `issues_ibfk_1` FOREIGN KEY (`account_id`) REFERENCES `users` (`account_id`) ON DELETE CASCADE) in /home/royalgames/public_html/contact/submit_issue.php:25
+Stack trace:
+#0 /home/royalgames/public_html/contact/submit_issue.php(25): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/submit_issue.php on line 25
+[10-Feb-2025 09:44:41 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'account' in 'field list' in /home/royalgames/public_html/contact/submit_issue.php:88
+Stack trace:
+#0 /home/royalgames/public_html/contact/submit_issue.php(88): mysqli->query('INSERT INTO iss...')
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/submit_issue.php on line 88
+[10-Feb-2025 09:46:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'upiid' in 'field list' in /home/royalgames/public_html/contact/submit_issue.php:88
+Stack trace:
+#0 /home/royalgames/public_html/contact/submit_issue.php(88): mysqli->query('INSERT INTO iss...')
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/submit_issue.php on line 88
+[10-Feb-2025 09:47:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'reciever_upi_id' in 'field list' in /home/royalgames/public_html/contact/submit_issue.php:88
+Stack trace:
+#0 /home/royalgames/public_html/contact/submit_issue.php(88): mysqli->query('INSERT INTO iss...')
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/submit_issue.php on line 88
+[10-Feb-2025 09:47:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'deposit_proof_path' in 'field list' in /home/royalgames/public_html/contact/submit_issue.php:88
+Stack trace:
+#0 /home/royalgames/public_html/contact/submit_issue.php(88): mysqli->query('INSERT INTO iss...')
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/submit_issue.php on line 88
+[10-Feb-2025 18:17:19 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 12
+[10-Feb-2025 18:17:19 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 13
+[10-Feb-2025 18:17:19 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'field list' in /home/royalgames/public_html/contact/fetch_issues.php:26
+Stack trace:
+#0 /home/royalgames/public_html/contact/fetch_issues.php(26): mysqli->prepare('SELECT id, issu...')
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/fetch_issues.php on line 26
+[10-Feb-2025 18:17:23 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 12
+[10-Feb-2025 18:17:23 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 13
+[10-Feb-2025 18:17:23 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'field list' in /home/royalgames/public_html/contact/fetch_issues.php:26
+Stack trace:
+#0 /home/royalgames/public_html/contact/fetch_issues.php(26): mysqli->prepare('SELECT id, issu...')
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/fetch_issues.php on line 26
+[10-Feb-2025 18:17:24 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 12
+[10-Feb-2025 18:17:24 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 13
+[10-Feb-2025 18:17:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'field list' in /home/royalgames/public_html/contact/fetch_issues.php:26
+Stack trace:
+#0 /home/royalgames/public_html/contact/fetch_issues.php(26): mysqli->prepare('SELECT id, issu...')
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/fetch_issues.php on line 26
+[10-Feb-2025 18:17:24 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 12
+[10-Feb-2025 18:17:24 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 13
+[10-Feb-2025 18:17:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'field list' in /home/royalgames/public_html/contact/fetch_issues.php:26
+Stack trace:
+#0 /home/royalgames/public_html/contact/fetch_issues.php(26): mysqli->prepare('SELECT id, issu...')
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/fetch_issues.php on line 26
+[10-Feb-2025 18:17:25 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 12
+[10-Feb-2025 18:17:25 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 13
+[10-Feb-2025 18:17:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'field list' in /home/royalgames/public_html/contact/fetch_issues.php:26
+Stack trace:
+#0 /home/royalgames/public_html/contact/fetch_issues.php(26): mysqli->prepare('SELECT id, issu...')
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/fetch_issues.php on line 26
+[10-Feb-2025 18:17:25 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 12
+[10-Feb-2025 18:17:25 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 13
+[10-Feb-2025 18:17:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'field list' in /home/royalgames/public_html/contact/fetch_issues.php:26
+Stack trace:
+#0 /home/royalgames/public_html/contact/fetch_issues.php(26): mysqli->prepare('SELECT id, issu...')
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/fetch_issues.php on line 26
+[10-Feb-2025 18:17:26 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 12
+[10-Feb-2025 18:17:26 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 13
+[10-Feb-2025 18:17:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'field list' in /home/royalgames/public_html/contact/fetch_issues.php:26
+Stack trace:
+#0 /home/royalgames/public_html/contact/fetch_issues.php(26): mysqli->prepare('SELECT id, issu...')
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/fetch_issues.php on line 26
+[10-Feb-2025 18:17:26 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 12
+[10-Feb-2025 18:17:26 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 13
+[10-Feb-2025 18:17:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'field list' in /home/royalgames/public_html/contact/fetch_issues.php:26
+Stack trace:
+#0 /home/royalgames/public_html/contact/fetch_issues.php(26): mysqli->prepare('SELECT id, issu...')
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/fetch_issues.php on line 26
+[10-Feb-2025 18:17:27 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 12
+[10-Feb-2025 18:17:27 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 13
+[10-Feb-2025 18:17:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'field list' in /home/royalgames/public_html/contact/fetch_issues.php:26
+Stack trace:
+#0 /home/royalgames/public_html/contact/fetch_issues.php(26): mysqli->prepare('SELECT id, issu...')
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/fetch_issues.php on line 26
+[10-Feb-2025 18:17:28 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 12
+[10-Feb-2025 18:17:28 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/royalgames/public_html/contact/fetch_issues.php on line 13
+[10-Feb-2025 18:17:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'field list' in /home/royalgames/public_html/contact/fetch_issues.php:26
+Stack trace:
+#0 /home/royalgames/public_html/contact/fetch_issues.php(26): mysqli->prepare('SELECT id, issu...')
+#1 {main}
+  thrown in /home/royalgames/public_html/contact/fetch_issues.php on line 26
+[03-Mar-2025 04:13:23 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'account_id' in 'field list' in /home/duiw13/public_html/contact/submit_issue.php:88
+Stack trace:
+#0 /home/duiw13/public_html/contact/submit_issue.php(88): mysqli->query('INSERT INTO iss...')
+#1 {main}
+  thrown in /home/duiw13/public_html/contact/submit_issue.php on line 88
+[03-Mar-2025 04:17:23 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'account_id' in 'field list' in /home/duiw13/public_html/contact/submit_issue.php:88
+Stack trace:
+#0 /home/duiw13/public_html/contact/submit_issue.php(88): mysqli->query('INSERT INTO iss...')
+#1 {main}
+  thrown in /home/duiw13/public_html/contact/submit_issue.php on line 88
+[03-Mar-2025 04:17:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'account_id' in 'field list' in /home/duiw13/public_html/contact/submit_issue.php:88
+Stack trace:
+#0 /home/duiw13/public_html/contact/submit_issue.php(88): mysqli->query('INSERT INTO iss...')
+#1 {main}
+  thrown in /home/duiw13/public_html/contact/submit_issue.php on line 88
+[03-Mar-2025 04:17:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'account_id' in 'field list' in /home/duiw13/public_html/contact/submit_issue.php:88
+Stack trace:
+#0 /home/duiw13/public_html/contact/submit_issue.php(88): mysqli->query('INSERT INTO iss...')
+#1 {main}
+  thrown in /home/duiw13/public_html/contact/submit_issue.php on line 88
+[03-Mar-2025 04:18:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'account_id' in 'field list' in /home/duiw13/public_html/contact/submit_issue.php:88
+Stack trace:
+#0 /home/duiw13/public_html/contact/submit_issue.php(88): mysqli->query('INSERT INTO iss...')
+#1 {main}
+  thrown in /home/duiw13/public_html/contact/submit_issue.php on line 88
+[03-Mar-2025 04:18:51 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'account_id' in 'field list' in /home/duiw13/public_html/contact/submit_issue.php:88
+Stack trace:
+#0 /home/duiw13/public_html/contact/submit_issue.php(88): mysqli->query('INSERT INTO iss...')
+#1 {main}
+  thrown in /home/duiw13/public_html/contact/submit_issue.php on line 88

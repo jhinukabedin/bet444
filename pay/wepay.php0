@@ -1,0 +1,119 @@
+<?php
+// Show errors for debug (disable in production)
+ini_set('display_errors', 1);
+ini_set('display_startup_errors', 1);
+error_reporting(E_ALL);
+date_default_timezone_set("Asia/Kolkata");
+
+
+
+// DB connection
+include ("../serive/samparka.php");
+
+// Step 1: Get amount & uid
+$ramt = isset($_GET['amount']) ? htmlspecialchars(mysqli_real_escape_string($conn, $_GET['amount'])) : '0';
+$uid = isset($_GET['uid']) ? htmlspecialchars(mysqli_real_escape_string($conn, $_GET['uid'])) : '';
+
+if (!$uid || !$ramt) {
+    die("Missing UID or Amount");
+}
+
+// Step 2: Format amount to 2 decimal places
+$dot_pos = strpos($ramt, '.');
+if ($dot_pos === false) {
+    $ramt .= '.00';
+} else {
+    $after_dot = substr($ramt, $dot_pos + 1);
+    $after_dot_length = strlen($after_dot);
+    if ($after_dot_length > 2) {
+        $ramt = substr($ramt, 0, $dot_pos + 3);
+    } elseif ($after_dot_length < 2) {
+        $ramt .= str_repeat('0', 2 - $after_dot_length);
+    }
+}
+
+// Step 3: Generate unique order ID
+function generateUniqueOrderID($conn) {
+    do {
+        $order_id = 'Bet 444' . rand(10000, 99999);
+        $check = mysqli_query($conn, "SELECT 1 FROM thevani WHERE dharavahi = '$order_id'");
+    } while (mysqli_num_rows($check) > 0);
+    return $order_id;
+}
+
+$order_id = generateUniqueOrderID($conn);
+
+// Step 4: Dummy redirect (real logic handled by webhook)
+$redirect_url = 'https://bet444.top/pay/done.html';
+
+// Step 5: Get user mobile
+$numquery = "SELECT mobile FROM shonu_subjects WHERE id = '$uid'";
+$numresult = $conn->query($numquery);
+if (!$numresult || mysqli_num_rows($numresult) === 0) {
+    die("Invalid UID or user not found");
+}
+$numarr = mysqli_fetch_assoc($numresult);
+$customer_mobile = '91' . $numarr['mobile'];
+
+// Step 6: FastZix API details
+$merchant_id = 'M7LJ2EHFM3P81741524317';
+$secret_key = '0sG9YV6dKCtzmzHYE1vyKxzlqLY93BHO';
+
+$data = [
+    'customer_mobile' => $customer_mobile,
+    'merch_id' => $merchant_id,
+    'amount' => (int) $ramt,
+    'order_id' => $order_id,
+    'currency' => 'INR',
+    'redirect_url' => $redirect_url,
+    'udf1' => $uid,
+    'udf2' => 'NA',
+    'udf3' => 'NA',
+    'udf4' => 'NA',
+    'udf5' => 'NA',
+];
+
+// Step 7: Generate signature
+ksort($data);
+$data_string = implode('|', array_map(fn($k, $v) => "$k=$v", array_keys($data), $data));
+$xverify = hash_hmac('sha256', $data_string, $secret_key);
+
+// Step 8: Call FastZix API
+$ch = curl_init('https://fastzix.in/api/v1/order');
+curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+curl_setopt($ch, CURLOPT_POST, true);
+curl_setopt($ch, CURLOPT_POSTFIELDS, json_encode($data));
+curl_setopt($ch, CURLOPT_HTTPHEADER, [
+    'Content-Type: application/json',
+    'X-VERIFY: ' . $xverify,
+]);
+
+$response = curl_exec($ch);
+curl_close($ch);
+$response_data = json_decode($response, true);
+
+// Step 9: Insert into thevani and redirect
+if ($response_data && isset($response_data['status']) && $response_data['status']) {
+    $payment_url = $response_data['result']['payment_url'];
+
+    $ist_now = date("Y-m-d H:i:s");
+    $insert_thevani = "INSERT INTO thevani (
+        balakedara, motta, dharavahi, mula, payid, ullekha, duravani,
+        dinankavannuracisi, madari, pavatiaidi, sthiti
+    ) VALUES (
+        '$uid', '$ramt', '$order_id', 'FZ UPI', 0, 'Wepay Init', 'N/A',
+        '$ist_now', 1005, 2, 0
+    )";
+
+    if (!mysqli_query($conn, $insert_thevani)) {
+        echo "<h3>Payment link created but failed to log in thevani:</h3><p>" . mysqli_error($conn) . "</p>";
+        exit;
+    }
+
+    // Redirect to FastZix payment page
+    header("Location: $payment_url");
+    exit;
+} else {
+    echo "<h3>Payment initiation failed:</h3><p>" . ($response_data['message'] ?? 'No response') . "</p>";
+}
+?>

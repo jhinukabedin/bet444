@@ -1,0 +1,1523 @@
+{
+    "gameCustomTypeLists": [],
+    "gameLists": [
+        {
+            "gameNameEn": "Thai HILO",
+            "gameID": "e1bf4c2cf1dcf91182d3caf8e944f425",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Thai-HILO.png"
+        },
+        {
+            "gameNameEn": "Xoc Dia",
+            "gameID": "87593975049b4839c5b9883188c825b8",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Xoc-Dia.png"
+        },
+        {
+            "gameNameEn": "Mr.Bean",
+            "gameID": "83bc9b50ddeb49403086070bc61c8dac",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Mr.Bean.png"
+        },
+        {
+            "gameNameEn": "Thai Fish Prawn Crab",
+            "gameID": "1636a3694f9eaab1ee27c253c43591aa",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Thai-Fish-Prawn-Crab.png"
+        },
+        {
+            "gameNameEn": "Tenfold Eggs",
+            "gameID": "4bcc8e305d6747e524d698ce02c9e2c7",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Tenfold-Eggs.png"
+        },
+        {
+            "gameNameEn": "Funky Bingo",
+            "gameID": "2075dc1439923a3210deba122fc0d631",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Funky-Bingo.png"
+        },
+        {
+            "gameNameEn": "Jungle Party",
+            "gameID": "bac6b204228688e24eb808caaa459f78",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Jungle-Party.png"
+        },
+        {
+            "gameNameEn": "Mummy's Treasure",
+            "gameID": "0fec5546ea03487eed57e76d4e57e608",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Mummys-Treasure.png"
+        },
+        {
+            "gameNameEn": "Mini Roulette",
+            "gameID": "421ca8d057205d7af4e8cfea22cc906b",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Mini-Roulette-.png"
+        },
+        {
+            "gameNameEn": "Mahjong Fruit",
+            "gameID": "52db8e8d4992293d9061398fc3f3869d",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Mahjong-Fruit.png"
+        },
+        {
+            "gameNameEn": "K.O. Island",
+            "gameID": "55170f3e8904083bb698e15494175b85",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/K.O.-Island.png"
+        },
+        {
+            "gameNameEn": "Dragon Ball Dozer",
+            "gameID": "5a0a7ee701c44fe34549b44333666148",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Dragon-Ball-Dozer.png"
+        },
+        {
+            "gameNameEn": "3 2 1Go!",
+            "gameID": "c002f8b5cd124abe27b50d5e082364f4",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/3-2-1Go!.png"
+        },
+        {
+            "gameNameEn": "Hanuman Bingo",
+            "gameID": "df98d0dcddb7526eecc11fe760a7d531",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Hanuman-Bingo.png"
+        },
+        {
+            "gameNameEn": "Alice Run",
+            "gameID": "7c0f4e40cbbfee4d8017b42cb081ed1e",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Alice-Run.png"
+        },
+        {
+            "gameNameEn": "Dragon Pachinko",
+            "gameID": "3f475158ba1e056a4858b18ba72a2887",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Dragon-Pachinko.png"
+        },
+        {
+            "gameNameEn": "Seotda",
+            "gameID": "8b410b635a270f49ff933fd188741abf",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Seotda.png"
+        },
+        {
+            "gameNameEn": "Alice Run JP",
+            "gameID": "b4c1e40c11261a77bdfa76dad2585da4",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Alice-Run-JP.png"
+        },
+        {
+            "gameNameEn": "Oneshot Fishing",
+            "gameID": "8beb52f0188e78a2f39cd5ea63e22232",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Oneshot-Fishing.png"
+        },
+        {
+            "gameNameEn": "Paradise",
+            "gameID": "201cd3554cef14c33b4f4011a9506d8d",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Paradise.png"
+        },
+        {
+            "gameNameEn": "Hero Fishing",
+            "gameID": "97bf63574981264cb987c086f51c4664",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Hero-Fishing.png"
+        },
+        {
+            "gameNameEn": "LuckyFishing",
+            "gameID": "bdbb2665530867b57a3e3a42103fe39a",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/LuckyFishing.png"
+        },
+        {
+            "gameNameEn": "Yaxing Live",
+            "gameID": "a751336c5ece3bedbed5b5d73113b665",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Yaxing-Live.png"
+        },
+        {
+            "gameNameEn": "motivation gaming",
+            "gameID": "709f3ade034d0eb105e087a0f8bebc09",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/motivation-gaming.png"
+        },
+        {
+            "gameNameEn": "CQ9 Lottery",
+            "gameID": "349cbd98815ed9b8cb3d081956760bbc",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/CQ9-Lottery.png"
+        },
+        {
+            "gameNameEn": "JumpHigh",
+            "gameID": "630a841b4cf75a38e2e657040f785e63",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/JumpHigh.png"
+        },
+        {
+            "gameNameEn": "Rave Jump",
+            "gameID": "b602205d6a56d999df188e17ecc2bc91",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Rave-Jump.png"
+        },
+        {
+            "gameNameEn": "Jump High 2",
+            "gameID": "8d57ec6274960fe2f2c252f4a49adf7f",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Jump-High-2.png"
+        },
+        {
+            "gameNameEn": "Jumping mobile",
+            "gameID": "1282953e9452fe2852cb1724b4b9d617",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Jumping-mobile.png"
+        },
+        {
+            "gameNameEn": "Good Fortune M",
+            "gameID": "50568ba2a8da9f30dded83dbbd3655d6",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Good-Fortune-M.png"
+        },
+        {
+            "gameNameEn": "God of War",
+            "gameID": "f4b6484dc2b96fc339604446cd042534",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/God-of-War.png"
+        },
+        {
+            "gameNameEn": "FlyOut",
+            "gameID": "afddbebb27c4b7408bda624aa9354aa7",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/FlyOut.png"
+        },
+        {
+            "gameNameEn": "Zeus",
+            "gameID": "0f944952a27be9ab52d8deabf275a552",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Zeus.png"
+        },
+        {
+            "gameNameEn": "DiscoNight M",
+            "gameID": "82839530d48814c586b8844b84693ca4",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/DiscoNight-M.png"
+        },
+        {
+            "gameNameEn": "Lucky Bats",
+            "gameID": "c069592afd5d6ffab7bf759a491a71cd",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Lucky-Bats.png"
+        },
+        {
+            "gameNameEn": "Good Fortune",
+            "gameID": "61d7c57fedb24242f4e56df7d5c80bfd",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Good-Fortune.png"
+        },
+        {
+            "gameNameEn": "JumpHigher",
+            "gameID": "80af0735d78f6056a920770abca9f51c",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/JumpHigher.png"
+        },
+        {
+            "gameNameEn": "Fa Cai Shen2",
+            "gameID": "da2929eef2ac66b7b3d44fdf0655c27a",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Fa-Cai-Shen2.png"
+        },
+        {
+            "gameNameEn": "God of War M",
+            "gameID": "46c55e2ba632f9ae9addda6e169f7743",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/God-of-War-M.png"
+        },
+        {
+            "gameNameEn": "Money Tree",
+            "gameID": "cee72070e3d6fee077cfcb9a050df57d",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Money-Tree.png"
+        },
+        {
+            "gameNameEn": "Rave Jump mobile",
+            "gameID": "7b0b749b726371330c991ad01513539a",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Rave-Jump-mobile.png"
+        },
+        {
+            "gameNameEn": "Lucky Bats M",
+            "gameID": "8d505ecfefce9b2c3058f58b415782b2",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Lucky-Bats-M.png"
+        },
+        {
+            "gameNameEn": "5 God Beasts",
+            "gameID": "7148d1ecd2f6787e3d4cfae4580a7b86",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/5-God-Beasts.png"
+        },
+        {
+            "gameNameEn": "THOR",
+            "gameID": "8e77c76cd001acc431fb96ce6d216f80",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/THOR.png"
+        },
+        {
+            "gameNameEn": "Cricket Fever",
+            "gameID": "a36b6a69ffa118773a5e828bcc74dcf8",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Cricket-Fever.png"
+        },
+        {
+            "gameNameEn": "FaCaiShen",
+            "gameID": "4fc25c66cbfd8068ff4a12faffe62469",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/FaCaiShen.png"
+        },
+        {
+            "gameNameEn": "Gu Gu Gu 3",
+            "gameID": "260d42bbe34ce7149c636e339100364b",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Gu-Gu-Gu-3.png"
+        },
+        {
+            "gameNameEn": "Move n' Jump",
+            "gameID": "8eba0f6d7c38fa6ced38f3abc6409e7f",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Move-n-Jump.png"
+        },
+        {
+            "gameNameEn": "Jump Higher mobile",
+            "gameID": "e78b31bc60d05582a34cc19871520cb6",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Jump-Higher-mobile.png"
+        },
+        {
+            "gameNameEn": "Flying Cai Shen",
+            "gameID": "660de502d52d1f4566aeab989491686f",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Flying-Cai-Shen.png"
+        },
+        {
+            "gameNameEn": "Fire Chibi 2",
+            "gameID": "b05efbb809025d5450f08bdec8febee2",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Fire-Chibi-2.png"
+        },
+        {
+            "gameNameEn": "DiscoNight",
+            "gameID": "4b5dce5597380d02a6daa1946ebfd118",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/DiscoNight.png"
+        },
+        {
+            "gameNameEn": "Wonderland",
+            "gameID": "8764cec7c0232e476536c00145089732",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Wonderland.png"
+        },
+        {
+            "gameNameEn": "Thor 2",
+            "gameID": "585f5e69e9fd929d2a78e3d392a22c8e",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Thor-2.png"
+        },
+        {
+            "gameNameEn": "Da Hong Zhong",
+            "gameID": "09000b2086ef8632326e33b75714639b",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Da-Hong-Zhong.png"
+        },
+        {
+            "gameNameEn": "Zhong Kui",
+            "gameID": "f57af26972d04aeb3918b407fd280187",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Zhong-Kui.png"
+        },
+        {
+            "gameNameEn": "Da Fa Cai",
+            "gameID": "7781583727b17e3c0abd06033338f15b",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Da-Fa-Cai.png"
+        },
+        {
+            "gameNameEn": "Flower Fortunes",
+            "gameID": "db0174a59d12ec0480cdfafa50fe8103",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Flower-Fortunes.png"
+        },
+        {
+            "gameNameEn": "Fire Queen 2",
+            "gameID": "a1f1dac8df2ab915628830539f8bb7d7",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Fire-Queen-2-.png"
+        },
+        {
+            "gameNameEn": "Baseball Fever",
+            "gameID": "1b2895c147b842611771c9815000aaa4",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Baseball-Fever.png"
+        },
+        {
+            "gameNameEn": "Double Fly",
+            "gameID": "dabd7e6cc8c05effa4d868ebc088f189",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Double-Fly-.png"
+        },
+        {
+            "gameNameEn": "Night City",
+            "gameID": "20ac774b757e927af3fd59a67e39254a",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Night-City.png"
+        },
+        {
+            "gameNameEn": "Funny Alpaca",
+            "gameID": "a6eeb19d6fce96c0b2aef905f01cd46b",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Funny-Alpaca.png"
+        },
+        {
+            "gameNameEn": "Invincible Elephant",
+            "gameID": "c66bcf7a826e781c96cd214c97ae2b67",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Invincible-Elephant.png"
+        },
+        {
+            "gameNameEn": "Chameleon",
+            "gameID": "88e704fd702c1318b8ac1b2c540ea308",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Chameleon.png"
+        },
+        {
+            "gameNameEn": "Treasure Pirate",
+            "gameID": "870473a09d666f7c52c3e655f2b64b77",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Treasure-Pirate.png"
+        },
+        {
+            "gameNameEn": "Six Candy",
+            "gameID": "aaff1c8eea4138515f7dc48b9c28503b",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Six-Candy.png"
+        },
+        {
+            "gameNameEn": "Fa Cai Shen M",
+            "gameID": "4c5fff40be0ac1e597fa24f3c0a656e9",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Fa-Cai-Shen-M.png"
+        },
+        {
+            "gameNameEn": "TreasureBowl",
+            "gameID": "5172f73c2829b9cec48b0c7d856ae26a",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/TreasureBowl.png"
+        },
+        {
+            "gameNameEn": "888 Cai Shen",
+            "gameID": "28a39e51864bae9fcebdbc6f738815de",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/888-Cai-Shen.png"
+        },
+        {
+            "gameNameEn": "Hercules",
+            "gameID": "93060689fb6ddb3823702549ae22fbc7",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Hercules.png"
+        },
+        {
+            "gameNameEn": "Fire Queen",
+            "gameID": "43177e1be3e726f8dd532c594a0fe54f",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Fire-Queen.png"
+        },
+        {
+            "gameNameEn": "So Sweet",
+            "gameID": "6e5050176c0efae891a5bcc9e8958329",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/So-Sweet.png"
+        },
+        {
+            "gameNameEn": "GuGuGu",
+            "gameID": "7ecdf8a456674beeb3665f2a0e15e322",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/GuGuGu.png"
+        },
+        {
+            "gameNameEn": "RaveHigh",
+            "gameID": "191678951989eed5609ce6cf2252f0c1",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/RaveHigh.png"
+        },
+        {
+            "gameNameEn": "Pyramid Raider",
+            "gameID": "068f8d42261ce77fef124de9608dc391",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Pyramid-Raider.png"
+        },
+        {
+            "gameNameEn": "Snow Queen",
+            "gameID": "7da3427f512c0ba7fe9acb69daab425d",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Snow-Queen.png"
+        },
+        {
+            "gameNameEn": "Water Margin",
+            "gameID": "fc003ead2149c77c1bb174cbfbdbe7bb",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Water-Margin.png"
+        },
+        {
+            "gameNameEn": "Hot Spin",
+            "gameID": "7057b9185aaee613216ff18352ad1c2f",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Hot-Spin.png"
+        },
+        {
+            "gameNameEn": "Super5",
+            "gameID": "e8a984c3aa5e951ef92b053b32ea7dd1",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Super5.png"
+        },
+        {
+            "gameNameEn": "Wolf Disco",
+            "gameID": "ec50f4c2e123475287a6bac7239d6db8",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Wolf-Disco.png"
+        },
+        {
+            "gameNameEn": "Football Fever M",
+            "gameID": "63adb18577103f9631aec0712cb398e2",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Football-Fever-M.png"
+        },
+        {
+            "gameNameEn": "Fire Chibi",
+            "gameID": "da8208a22454260a50438c1e1806ea69",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Fire-Chibi.png"
+        },
+        {
+            "gameNameEn": "6 Toros",
+            "gameID": "4b4d1cb0e676f342db428ac898d5a3ac",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/6-Toros.png"
+        },
+        {
+            "gameNameEn": "Mirror Mirror",
+            "gameID": "d9550ed556610505851f425c37fb57fd",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Mirror-Mirror.png"
+        },
+        {
+            "gameNameEn": "MuayThai",
+            "gameID": "a27e8f382f0ce434b0c42079ebe33221",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/MuayThai.png"
+        },
+        {
+            "gameNameEn": "Rave Jump2",
+            "gameID": "b9aeb15cd98fb93d5dca0bbddbc9c79f",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Rave-Jump2.png"
+        },
+        {
+            "gameNameEn": "Aladdin's lamp",
+            "gameID": "44b775adacc090fd07ad6b24a6b55963",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Aladdins-lamp.png"
+        },
+        {
+            "gameNameEn": "Striker WILD",
+            "gameID": "4a3a333562badf48383a10c7fbf8de26",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Striker-WILD.png"
+        },
+        {
+            "gameNameEn": "WaterWorld",
+            "gameID": "0eebf2f9aaa4705795ce5b01780751ef",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/WaterWorld.png"
+        },
+        {
+            "gameNameEn": "Fa Cai Fu Wa",
+            "gameID": "bad08f4186e60ce20918fcc23a955d7c",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Fa-Cai-Fu-Wa.png"
+        },
+        {
+            "gameNameEn": "Mr. Miser",
+            "gameID": "264af007099b8306f9c4e4e45485500d",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Mr.-Miser.png"
+        },
+        {
+            "gameNameEn": "Uproar In Heaven",
+            "gameID": "86c2ea7d87d4ca8f8f305a0a0b0de846",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Uproar-In-Heaven.png"
+        },
+        {
+            "gameNameEn": "GuGuGu2",
+            "gameID": "506e63d96c5377a1d0d2368357e323f9",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/GuGuGu2.png"
+        },
+        {
+            "gameNameEn": "Wheel Money",
+            "gameID": "cf4cfcd1f517360be7e3f5e35cb277ef",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Wheel-Money.png"
+        },
+        {
+            "gameNameEn": "5 Boxing",
+            "gameID": "6075420770ec2fe9c31b48159729299c",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/5-Boxing.png"
+        },
+        {
+            "gameNameEn": "Dragon Ball",
+            "gameID": "83e1f2077918e63f9cbde70f6e3d9ce0",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Dragon-Ball.png"
+        },
+        {
+            "gameNameEn": "The Beast War",
+            "gameID": "8c9750a6cc03f3d0af0a7853ac124fda",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/The-Beast-War.png"
+        },
+        {
+            "gameNameEn": "HappyRichYear",
+            "gameID": "cbce4da7f8b89f8b6b569af14af75d9c",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/HappyRichYear.png"
+        },
+        {
+            "gameNameEn": "Floating Market",
+            "gameID": "a34f4808447d12be37d16adf9eaed572",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Floating-Market.png"
+        },
+        {
+            "gameNameEn": "King of Atlantis",
+            "gameID": "e4a15094c2ae54ffc6d77187fff0d2d7",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/King-of-Atlantis.png"
+        },
+        {
+            "gameNameEn": "Apsaras",
+            "gameID": "feb4444198c8146d213f9594325ff7d7",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Apsaras.png"
+        },
+        {
+            "gameNameEn": "The Chicken House",
+            "gameID": "2e5f381d3f9db2217fb113c829a79f2a",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/The-Chicken-House.png"
+        },
+        {
+            "gameNameEn": "Zeus M",
+            "gameID": "fb33a6613e5ba5b8e42f035fbd4e103d",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Zeus-M.png"
+        },
+        {
+            "gameNameEn": "777",
+            "gameID": "521c3e444d06b25dc5ed6b6768200d44",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/777.png"
+        },
+        {
+            "gameNameEn": "LuckyBatsJP",
+            "gameID": "9bef1fbf45383b40e170c57a06352a37",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/LuckyBatsJP.png"
+        },
+        {
+            "gameNameEn": "WuKong&Peaches",
+            "gameID": "d0436aec31880e65ad98eef9b3981fcb",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/WuKong&Peaches.png"
+        },
+        {
+            "gameNameEn": "Sky Lanterns",
+            "gameID": "48f9ce3f231f3993c6ec908509d61688",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Sky-Lanterns.png"
+        },
+        {
+            "gameNameEn": "Kronos",
+            "gameID": "f6747563ecef5cb4803e523cc40d7496",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Kronos.png"
+        },
+        {
+            "gameNameEn": "Hephaestus",
+            "gameID": "ccd2f2ff80e15cf4972f1d6357c0f8d5",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Hephaestus.png"
+        },
+        {
+            "gameNameEn": "King Kong Shake",
+            "gameID": "364284517a08f983992e3ee471960c0d",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/King-Kong-Shake.png"
+        },
+        {
+            "gameNameEn": "Gu Gu Gu 2 M",
+            "gameID": "24e0e334a06f1c2f609908ea51f56945",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/-Gu-Gu-Gu-2-M.png"
+        },
+        {
+            "gameNameEn": "Fortune Dragon",
+            "gameID": "3b00fa061de9d0a6ed9843fa95ddb5dc",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Fortune-Dragon.png"
+        },
+        {
+            "gameNameEn": "Shou-Xin",
+            "gameID": "2b0b1d8d7c8c49ae282f328795916fd1",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Shou-Xin.png"
+        },
+        {
+            "gameNameEn": "Mafia",
+            "gameID": "a239266b6011750a0105b676ca92b2f3",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Mafia.png"
+        },
+        {
+            "gameNameEn": "Hot DJ",
+            "gameID": "3f1df3f204333b25730681b291a60333",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Hot-DJ.png"
+        },
+        {
+            "gameNameEn": "Mr. Rich",
+            "gameID": "a34dc998bf7f4c4c0a62b2810cd0e30e",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Mr.-Rich.png"
+        },
+        {
+            "gameNameEn": "Rave Jump 2 M",
+            "gameID": "73e303cf417c6bd211ef536507a35b82",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Rave-Jump-2-M.png"
+        },
+        {
+            "gameNameEn": "Fire Chibi M",
+            "gameID": "7fa49af4cf85457b5340d98cbe282563",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Fire-Chibi-M.png"
+        },
+        {
+            "gameNameEn": "Wolf Moon",
+            "gameID": "fda7ba3b397e7940596a30639e2ab9e1",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Wolf-Moon.png"
+        },
+        {
+            "gameNameEn": "Football Fever",
+            "gameID": "551c0c158cfcbe2d8c97960f70c7fec8",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Football-Fever.png"
+        },
+        {
+            "gameNameEn": "Golden Eggs",
+            "gameID": "69092d998124631d4a8925944bce67b5",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Golden-Eggs.png"
+        },
+        {
+            "gameNameEn": "CHICAGOⅡ",
+            "gameID": "1112003dee0f8525b1cbee98a6ab1368",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/CHICAGOII.png"
+        },
+        {
+            "gameNameEn": "TreasureBowlJP",
+            "gameID": "a302435d829c9a6b823b508c2df7aec9",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/TreasureBowlJP.png"
+        },
+        {
+            "gameNameEn": "Apollo",
+            "gameID": "9f6d5cad4677d3aa3feeb7b907d9a93a",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Apollo.png"
+        },
+        {
+            "gameNameEn": "OrientalBeauty",
+            "gameID": "0e15fd4fa6b9590001cdd71555bd8b87",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/OrientalBeauty.png"
+        },
+        {
+            "gameNameEn": "Hero of the 3 Kingdoms - Cao Cao",
+            "gameID": "a174a38fb0fb007d348c03086ed0efed",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Hero-of-the-3-Kingdoms-Cao-Cao.png"
+        },
+        {
+            "gameNameEn": "Sweet POP",
+            "gameID": "e51f1ecea20f87eee1149dac9e78852c",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Sweet-POP.png"
+        },
+        {
+            "gameNameEn": "Myeong-ryang",
+            "gameID": "5c10bbe32ed9527d19711986973968a4",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Myeong-ryang.png"
+        },
+        {
+            "gameNameEn": "Treasure House",
+            "gameID": "8a244973588309c9d06b3d2f23020e1e",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Treasure-House.png"
+        },
+        {
+            "gameNameEn": "Wing Chun",
+            "gameID": "c20937482acb4256f02c2d9f72258fbe",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Wing-Chun.png"
+        },
+        {
+            "gameNameEn": "Fortune Totem",
+            "gameID": "7941e7cf88f7a30533b7c7ab98b3c639",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Fortune-Totem.png"
+        },
+        {
+            "gameNameEn": "Running Animals",
+            "gameID": "522977276f1e38334bb71762710d1d8b",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Running-Animals.png"
+        },
+        {
+            "gameNameEn": "Fire777",
+            "gameID": "2453bbce4a11850700f3f8634a130e4f",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Fire777.png"
+        },
+        {
+            "gameNameEn": "Vampire Kiss",
+            "gameID": "b0bf4de1e3881b266a4dfc442e1f665d",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Vampire-Kiss.png"
+        },
+        {
+            "gameNameEn": "WanBaoDino",
+            "gameID": "557550df7526b2a8641c08b14c50304d",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/WanBaoDino.png"
+        },
+        {
+            "gameNameEn": "Ne Zha Advent",
+            "gameID": "c0adf8478aef16eae670cce8258623b1",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Ne-Zha-Advent.png"
+        },
+        {
+            "gameNameEn": "Greek Gods",
+            "gameID": "15e8bdff25079b4be98f84cdea37d1ed",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Greek-Gods.png"
+        },
+        {
+            "gameNameEn": "Zuma Wild",
+            "gameID": "b1c4e04fc5de9e6fe06baf44a650d0e6",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Zuma-Wild.png"
+        },
+        {
+            "gameNameEn": "Dragon Koi",
+            "gameID": "f800040e6818ede103dc94b3d3bebbc5",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Dragon-Koi.png"
+        },
+        {
+            "gameNameEn": "SkrSkr",
+            "gameID": "316d8570b1c69f52046d5bb0bbb0a0e3",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/SkrSkr.png"
+        },
+        {
+            "gameNameEn": "Acrobatics",
+            "gameID": "b8f1a2b30586584ac0f20b9ba426ee60",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Acrobatics.png"
+        },
+        {
+            "gameNameEn": "Ganesha Jr.",
+            "gameID": "461e0b9219d51eda0f6413b19153a1c6",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Ganesha-Jr..png"
+        },
+        {
+            "gameNameEn": "Yuan Bao",
+            "gameID": "5e4818e6c8946a3d71653e3d22a9a1c9",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Yuan-Bao.png"
+        },
+        {
+            "gameNameEn": "Wild Tarzan",
+            "gameID": "dd2046e37aa94f0a6b77497452ac0286",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Wild-Tarzan.png"
+        },
+        {
+            "gameNameEn": "Diamond treasure",
+            "gameID": "2f3e4881d605653d536e8b5ab21e113b",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/-Diamond-treasure.png"
+        },
+        {
+            "gameNameEn": "TreasureIsland",
+            "gameID": "b3c866fb2c529acf4175603e2c02d074",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/TreasureIsland.png"
+        },
+        {
+            "gameNameEn": "Red Phoenix",
+            "gameID": "a7034f531232014969b8b613fccd0a47",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Red-Phoenix.png"
+        },
+        {
+            "gameNameEn": "Gu Gu Gu M",
+            "gameID": "b5d1c587f497cd331d18f3a618f99229",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Gu-Gu-Gu-M.png"
+        },
+        {
+            "gameNameEn": "Detective Dee2",
+            "gameID": "d91e2b4c05cd7ac6ac59adb3d5f853ab",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Detective-Dee2.png"
+        },
+        {
+            "gameNameEn": "Lucky Tigers",
+            "gameID": "b18de9efd3c251a32eed6ac7e97c67d7",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Lucky-Tigers.png"
+        },
+        {
+            "gameNameEn": "Dragon Heart",
+            "gameID": "d8cb3a9429cd45c2ec612cb3220acecd",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Dragon-Heart.png"
+        },
+        {
+            "gameNameEn": "Lord Ganesha",
+            "gameID": "89c763b3761557eaa960d022cdd73921",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Lord-Ganesha.png"
+        },
+        {
+            "gameNameEn": "Hot Pinatas",
+            "gameID": "171dd44d68bd47df9d2bc386082ca340",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Hot-Pinatas.png"
+        },
+        {
+            "gameNameEn": "888",
+            "gameID": "708c6a3de19dd4d7674efea3ef2fe40f",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/888.png"
+        },
+        {
+            "gameNameEn": "RunningToro",
+            "gameID": "2df7d3f0fb6dc289a29d58067ab1c596",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/RunningToro.png"
+        },
+        {
+            "gameNameEn": "Gold Stealer",
+            "gameID": "9cec85e2f5c2a0545c10825e897ec433",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Gold-Stealer.png"
+        },
+        {
+            "gameNameEn": "All Star Team",
+            "gameID": "8677aafb4968ee948c42ef31cbcc6c66",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/All-Star-Team.png"
+        },
+        {
+            "gameNameEn": "Dragon's Treasure",
+            "gameID": "9b8589482492af6a92397a889ce24784",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Dragons-Treasure.png"
+        },
+        {
+            "gameNameEn": "Great Lion",
+            "gameID": "e91f6b84921858afd5a62284d0dfa89b",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Great-Lion.png"
+        },
+        {
+            "gameNameEn": "Burning Xi-You",
+            "gameID": "979fc001722dd7c46edab5a787b86d21",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Burning-Xi-You.png"
+        },
+        {
+            "gameNameEn": "All Wilds",
+            "gameID": "bb5c0ea65687c2ee63980f644045f9e4",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/All-Wilds.png"
+        },
+        {
+            "gameNameEn": "Jewel Luxury",
+            "gameID": "572ed9f08de5745603c052fd759989c5",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Jewel-Luxury.png"
+        },
+        {
+            "gameNameEn": "Meow",
+            "gameID": "271a0b04341b9b57c9fd46dbc8bb333a",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Meow.png"
+        },
+        {
+            "gameNameEn": "Loy Krathong",
+            "gameID": "d63414a615aa145466625ec440176f8e",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Loy-Krathong.png"
+        },
+        {
+            "gameNameEn": "The Cupids",
+            "gameID": "3c71b0060fe7214f73ac21af86148b03",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/The-Cupids.png"
+        },
+        {
+            "gameNameEn": "Fruit King",
+            "gameID": "748c8f874063d6629dfc910dd38e85e5",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Fruit-King.png"
+        },
+        {
+            "gameNameEn": "Chicky Parm Parm",
+            "gameID": "ff89d148948baec771661f4047e7215c",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Chicky-Parm-Parm.png"
+        },
+        {
+            "gameNameEn": "WonWonWon",
+            "gameID": "5c60a8521f10c864de5b1da61e1b014c",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/WonWonWon.png"
+        },
+        {
+            "gameNameEn": "Magic World",
+            "gameID": "4c70c186616f00adb7cec5d6e58ed604",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Magic-World.png"
+        },
+        {
+            "gameNameEn": "Sherlock Holmes",
+            "gameID": "f4ee292edc93a670a25e31e3d8ae3303",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Sherlock-Holmes.png"
+        },
+        {
+            "gameNameEn": "Summer Mood",
+            "gameID": "d67b92dd4bc3a7180aecf6a5f4eb61ed",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Summer-Mood.png"
+        },
+        {
+            "gameNameEn": "God Of Chess",
+            "gameID": "f72b5f2d241bc0ee370965f21692b96d",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/God-Of-Chess.png"
+        },
+        {
+            "gameNameEn": "FruitKingII",
+            "gameID": "737224273b2595a5fc6d5b419611ff00",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/FruitKingII.png"
+        },
+        {
+            "gameNameEn": "Xmas",
+            "gameID": "86731029d440380de665d1705be2cbc8",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Xmas.png"
+        },
+        {
+            "gameNameEn": "Six Gacha",
+            "gameID": "a1676b8d40667bab6d107601347ab3c6",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Six-Gacha.png"
+        },
+        {
+            "gameNameEn": "Gophers War",
+            "gameID": "82af8f5ea9cb9003accab2a685f6b7dc",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Gophers-War.png"
+        },
+        {
+            "gameNameEn": "Ninja Raccoon",
+            "gameID": "071b756a4d6b454a87641fa021d18e11",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Ninja-Raccoon.png"
+        },
+        {
+            "gameNameEn": "Fruity Carnival",
+            "gameID": "d859be0e915d1b72d6c3125fd3764eb0",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Fruity-Carnival.png"
+        },
+        {
+            "gameNameEn": "Football Baby",
+            "gameID": "9f0cc6b78e12cc19bcfcd95488b5d781",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Football-Baby.png"
+        },
+        {
+            "gameNameEn": "Pharaoh's Gold",
+            "gameID": "d40765682df6cd384a6624bdf2a6be8f",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Pharaohs-Gold.png"
+        },
+        {
+            "gameNameEn": "Poseidon",
+            "gameID": "2d44ee24e038513e1d8680d4dd534348",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Poseidon.png"
+        },
+        {
+            "gameNameEn": "LongLongLong",
+            "gameID": "cf576c4aecc1bd3b077b4a78d1b426ec",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/LongLongLong.png"
+        },
+        {
+            "gameNameEn": "Detective Dee",
+            "gameID": "bda2e6a2e08382ae3e6cc407ab2a209c",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Detective-Dee.png"
+        },
+        {
+            "gameNameEn": "LuckyBoxes",
+            "gameID": "bcefd23a1c86c94c430ca39868eb36cc",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/LuckyBoxes.png"
+        },
+        {
+            "gameNameEn": "Crazy NuoZha",
+            "gameID": "b9a08190e3f3aec328ddae2b0c43bb15",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Crazy-NuoZha.png"
+        },
+        {
+            "gameNameEn": "Ecstatic Circus",
+            "gameID": "7f8fd8227e3b31934e1d86c0a5afb938",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Ecstatic-Circus.png"
+        },
+        {
+            "gameNameEn": "Dollar Bomb",
+            "gameID": "b54ad2b8e8217c07a22495f18589c276",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Dollar-Bomb.png"
+        },
+        {
+            "gameNameEn": "Fortune Gate",
+            "gameID": "a493bdd1bbe559f7a3fa5e5947982242",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Fortune-Gate.png"
+        },
+        {
+            "gameNameEn": "Sakura Legend",
+            "gameID": "8658e005b8bffc8e727a8846dae13900",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Sakura-Legend.png"
+        },
+        {
+            "gameNameEn": "Songkran Festival",
+            "gameID": "2cb558412aaccd52d6ad8b436953c73c",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Songkran-Festival.png"
+        },
+        {
+            "gameNameEn": "Coin Spinner",
+            "gameID": "48d0db2eab9a513a3c0974896e2ba704",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Coin-Spinner.png"
+        },
+        {
+            "gameNameEn": "XIYOUJI",
+            "gameID": "4023d4dc30fb1e751576018ff64610df",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/XIYOUJI.png"
+        },
+        {
+            "gameNameEn": "Sun Er Niang",
+            "gameID": "807a7b2beca7903201adb021098ad95c",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Sun-Er-Niang.png"
+        },
+        {
+            "gameNameEn": "The Dragon Brings Wealth",
+            "gameID": "57e95e50da6625ed1e3c00e6266e39cb",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/The-Dragon-Brings-Wealth.png"
+        },
+        {
+            "gameNameEn": "ROLLING DRAGON",
+            "gameID": "77c171c91fb589c2c91879a4ebe8c911",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/ROLLING-DRAGON-.png"
+        },
+        {
+            "gameNameEn": "Lonely Planet",
+            "gameID": "b8d4831b3631a06e1bfbe3da5e951789",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Lonely-Planet.png"
+        },
+        {
+            "gameNameEn": "World Cup Russia2018",
+            "gameID": "2409e5731f75846c32589aa11e97bf7b",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/World-Cup-Russia2018.png"
+        },
+        {
+            "gameNameEn": "Football Boots",
+            "gameID": "2058fb035a2950763935dcdb3552046d",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Football-Boots.png"
+        },
+        {
+            "gameNameEn": "Oo Ga Cha Ka",
+            "gameID": "109f1875d5ab0981b08e958828a6118d",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Oo-Ga-Cha-Ka.png"
+        },
+        {
+            "gameNameEn": "MONKEY KING",
+            "gameID": "fed3b52ed8e9d709e637a9482f576c64",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/MONKEY-KING.png"
+        },
+        {
+            "gameNameEn": "Monster Hunter",
+            "gameID": "01d19cf2fedc3bc18e2b8e880af687ed",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Monster-Hunter.png"
+        },
+        {
+            "gameNameEn": "JIN LIAN PAN",
+            "gameID": "2745d0933a8ab0621b76bb93f5a549cc",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/JIN-LIAN-PAN-.png"
+        },
+        {
+            "gameNameEn": "GoldenEggsJP",
+            "gameID": "6da38883f15c06b796d8daaed7f80939",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/GoldenEggsJP.png"
+        },
+        {
+            "gameNameEn": "LongLaiFa",
+            "gameID": "ca69f05fd2a52a9fdee69dd819cbb4be",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/LongLaiFa.png"
+        },
+        {
+            "gameNameEn": "HUGA",
+            "gameID": "4e46334e0abde53e5e6cabe78f106764",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/HUGA.png"
+        },
+        {
+            "gameNameEn": "PARTY ISLAND",
+            "gameID": "9b7af082e879ebb276affc760668b54d",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/PARTY-ISLAND.png"
+        },
+        {
+            "gameNameEn": "Double Happiness",
+            "gameID": "3632e72eedf24ef82f034d02282f90d4",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Double-Happiness.png"
+        },
+        {
+            "gameNameEn": "Big Wolf",
+            "gameID": "4fc02a42d9981442dc20fe9e03d169ad",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Big-Wolf.png"
+        },
+        {
+            "gameNameEn": "Empress Wu",
+            "gameID": "0582ab3045c14b6268606c11f4d19f95",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Empress-Wu-.png"
+        },
+        {
+            "gameNameEn": "TIGER HERO",
+            "gameID": "f523bb4fbe0dad42c44121cfdfe3ec9d",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/TIGER-HERO.png"
+        },
+        {
+            "gameNameEn": "MonkeyOfficeLegend",
+            "gameID": "a26b4a919b9bc8865599ca5f105a8e58",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/MonkeyOfficeLegend.png"
+        },
+        {
+            "gameNameEn": "Pub Tycoon",
+            "gameID": "3a2bd5e7a1b3366cde75570d3ad93de8",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Pub-Tycoon.png"
+        },
+        {
+            "gameNameEn": "MULAN",
+            "gameID": "bb28e417cbd03f0ab9be560fdf7773e9",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/MULAN.png"
+        },
+        {
+            "gameNameEn": "Mega Winner",
+            "gameID": "6667585b48442cde4516e2f6648dc530",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Mega-Winner.png"
+        },
+        {
+            "gameNameEn": "Lin Chong",
+            "gameID": "d46355c4d9fc77c4ae9d9df297390fb0",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Lin-Chong.png"
+        },
+        {
+            "gameNameEn": "Slot 777",
+            "gameID": "3d76faac5931819507b7dfba02377f35",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Slot-777.png"
+        },
+        {
+            "gameNameEn": "Lucky 3",
+            "gameID": "a369313204e62dbc8584d75cd3addc82",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Lucky-3.png"
+        },
+        {
+            "gameNameEn": "Pig Of Luck",
+            "gameID": "ef392c2fec8ad75d77131252b6ff3663",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Pig-Of-Luck.png"
+        },
+        {
+            "gameNameEn": "Boots of Luck",
+            "gameID": "316b9e21b4bde165e506351ecf833930",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Boots-of-Luck.png"
+        },
+        {
+            "gameNameEn": "Fortune Spirits",
+            "gameID": "a7f80a70e62368c389a23b300ccbf8a1",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Fortune-Spirits.png"
+        },
+        {
+            "gameNameEn": "GENIE",
+            "gameID": "598c5d9c30378fdd48d4dfa2bb8c0c46",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/GENIE.png"
+        },
+        {
+            "gameNameEn": "Rush Hour",
+            "gameID": "9d9bf67a8b6b1faf5a1dbfe6ff3dd206",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Rush-Hour.png"
+        },
+        {
+            "gameNameEn": "Treasure of Seti",
+            "gameID": "528101a83d7f3518896e4fce061948f7",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Treasure-of-Seti.png"
+        },
+        {
+            "gameNameEn": "Wild Fudge",
+            "gameID": "cb9ddf2d9f433e19ca3d7fda21e520c9",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Wild-Fudge.png"
+        },
+        {
+            "gameNameEn": "Diamond Fruit",
+            "gameID": "1360fd1d5b971769cdbc922b51303e3a",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Diamond-Fruit.png"
+        },
+        {
+            "gameNameEn": "Da Fu Xing",
+            "gameID": "804e9adae94f35f16a2d93bc584f7da0",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Da-Fu-Xing.png"
+        },
+        {
+            "gameNameEn": "Master Panda",
+            "gameID": "4a687f358c03e98ffbc4df618b2f1566",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Master-Panda.png"
+        },
+        {
+            "gameNameEn": "Queen Of Dead",
+            "gameID": "f09e471f10d60dfc7fd9876c6711d8c8",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Queen-Of-Dead.png"
+        },
+        {
+            "gameNameEn": "Songkran",
+            "gameID": "fb1c07944e9b30c773975d5761f715b3",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Songkran.png"
+        },
+        {
+            "gameNameEn": "Dragon Hunters",
+            "gameID": "9a1d746be3ce06c9617fde95da7299e7",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Dragon-Hunters.png"
+        },
+        {
+            "gameNameEn": "The Legend Of Snake",
+            "gameID": "6ac22b2754657ac1f92c52c216ca3123",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/The-Legend-Of-Snake-.png"
+        },
+        {
+            "gameNameEn": "Niu Niu Niu",
+            "gameID": "ca92c58e1ba7a064226fd292e08f1e1f",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Niu-Niu-Niu.png"
+        },
+        {
+            "gameNameEn": "Royal Fruit",
+            "gameID": "2dc730c7c7cabe3ced14eadf4f800d23",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Royal-Fruit.png"
+        },
+        {
+            "gameNameEn": "Golden Mayan",
+            "gameID": "4ca28ba2df8175e7742aafb08cb93acb",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Golden-Mayan.png"
+        },
+        {
+            "gameNameEn": "Wild Chameleon",
+            "gameID": "1449bcd0cf997fcbd5db51b71f5a3afd",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Wild-Chameleon.png"
+        },
+        {
+            "gameNameEn": "Hollywood Pets",
+            "gameID": "b3626929bd5b55514e43cc9ea30ecdcf",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Hollywood-Pets.png"
+        },
+        {
+            "gameNameEn": "Fishing King",
+            "gameID": "396c1296f9805ec93cb73764c11e939b",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Fishing-King.png"
+        },
+        {
+            "gameNameEn": "Myth",
+            "gameID": "6d7d54e9ac5d6fbccb4e90f59bb07f54",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Myth.png"
+        },
+        {
+            "gameNameEn": "Nezha",
+            "gameID": "c7177ae93f8b8ad8015d1c15fc84358f",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Nezha.png"
+        },
+        {
+            "gameNameEn": "HAPPY BUDDHA",
+            "gameID": "7e64a66d0d74af9f173ab913576b61ce",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/HAPPY-BUDDHA.png"
+        },
+        {
+            "gameNameEn": "Cirque de fous",
+            "gameID": "d9d86e86284357426995e080250e2662",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Cirque-de-fous.png"
+        },
+        {
+            "gameNameEn": "JUNGLE ISLAND",
+            "gameID": "8797a9b3500b2cc510aab54f8f65c9b0",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/JUNGLE-ISLAND.png"
+        },
+        {
+            "gameNameEn": "Hong Kong Flavor",
+            "gameID": "32b8e2de14d2dc9fa7de9e60c39181e2",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Hong-Kong-Flavor.png"
+        },
+        {
+            "gameNameEn": "Beanstalk",
+            "gameID": "bc6315b1d328ba2a6719d3ce54ecfc6d",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Beanstalk.png"
+        },
+        {
+            "gameNameEn": "Xmas Tales",
+            "gameID": "5aa01f1fb8c92635c69d399deda516b2",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Xmas-Tales.png"
+        },
+        {
+            "gameNameEn": "Peeking Banker Bull-Bull",
+            "gameID": "e21186914febf15786f84951e013a37a",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Peeking-Banker-Bull-Bull.png"
+        },
+        {
+            "gameNameEn": "Banker Dice Bull-Bull",
+            "gameID": "874ef5c8f7c51b3e6e8d8f3189917219",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Banker-Dice-Bull-Bull.png"
+        },
+        {
+            "gameNameEn": "Thai Pok Deng",
+            "gameID": "5843c49f399e462d8e4852c45bf14d34",
+            "customGameType": 0,
+            "img": "https://huidu-bucket.s3.ap-southeast-1.amazonaws.com/api/cq9/Thai-Pok-Deng.png"
+        },
+        {
+            "gameNameEn": "Marbles01",
+            "gameID": "d9ec3edd92f34bdd66c6cbaec78111f9",
+            "customGameType": 0,
+            "img": ""
+        },
+        {
+            "gameNameEn": "Marbles02",
+            "gameID": "56f9804dd68be4833ce8243234a284f8",
+            "customGameType": 0,
+            "img": ""
+        },
+        {
+            "gameNameEn": "Lobby",
+            "gameID": "994e2581bef1a059e61534f3d8babb20",
+            "customGameType": 0,
+            "img": ""
+        },
+        {
+            "gameNameEn": "Wild Disco Night",
+            "gameID": "4765f45825faa862df239b766e29c15c",
+            "customGameType": 0,
+            "img": ""
+        }
+    ]
+}

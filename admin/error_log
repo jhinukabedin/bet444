@@ -1,0 +1,1359 @@
+[07-Jul-2025 04:13:16 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/dashboard.php on line 3
+[07-Jul-2025 05:13:49 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/dashboard.php on line 3
+[07-Jul-2025 05:59:25 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/dashboard.php on line 3
+[07-Jul-2025 08:52:05 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/wingo1min.php on line 3
+[07-Jul-2025 14:56:19 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:21 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:23 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:25 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:27 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:29 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:31 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:33 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:35 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:37 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:39 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:41 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:43 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:45 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:47 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:49 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:51 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:53 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:55 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:57 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:56:59 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:01 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:03 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:05 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:07 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:09 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:12 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:16 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:18 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:20 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:22 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:24 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:26 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:28 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:30 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:32 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:34 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:36 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:38 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:40 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:42 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:44 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:46 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:48 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:50 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:52 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:54 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:56 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:57:58 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:00 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:02 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:04 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:06 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:08 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:10 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:12 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:14 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:16 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:18 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:20 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:22 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:24 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:26 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:28 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:30 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:32 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:34 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:36 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:38 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:40 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:42 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:44 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:46 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:48 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:50 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:52 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:54 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:56 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:58:58 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:00 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:02 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:04 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:06 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:08 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:10 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:12 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:14 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:16 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:18 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:20 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:22 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:24 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:26 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:28 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:30 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:32 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:34 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:36 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:38 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:40 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:42 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:44 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:46 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:48 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:50 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:52 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:54 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:56 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 14:59:58 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:00 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:02 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:05 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:06 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:08 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:12 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:14 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:16 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:18 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:20 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:22 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:24 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:26 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:28 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:30 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:32 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:34 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:36 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 15:00:38 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'colo17_bdg.gellaluhogiondu_aidudi_drei_phalitansa' doesn't exist in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php(7): mysqli_query(Object(mysqli), 'select * from `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/ottu_gellaluhogiondu_aidudi_drei.php on line 7
+[07-Jul-2025 09:45:20 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/dashboard.php on line 3
+[07-Jul-2025 15:45:12 Asia/Karachi] PHP Warning:  Undefined variable $con in /home/colo17/public_html/newbdgadmin/addupi.php on line 164
+[07-Jul-2025 15:45:12 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/addupi.php:164
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/addupi.php(164): mysqli_query(NULL, 'SELECT * FROM d...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/addupi.php on line 164
+[07-Jul-2025 15:45:18 Asia/Karachi] PHP Warning:  Undefined variable $con in /home/colo17/public_html/newbdgadmin/addupi.php on line 164
+[07-Jul-2025 15:45:18 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/addupi.php:164
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/addupi.php(164): mysqli_query(NULL, 'SELECT * FROM d...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/addupi.php on line 164
+[07-Jul-2025 15:46:09 Asia/Karachi] PHP Warning:  Undefined variable $con in /home/colo17/public_html/newbdgadmin/addupi.php on line 164
+[07-Jul-2025 15:46:09 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/addupi.php:164
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/addupi.php(164): mysqli_query(NULL, 'SELECT * FROM d...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/addupi.php on line 164
+[07-Jul-2025 15:46:21 Asia/Karachi] PHP Warning:  Undefined variable $con in /home/colo17/public_html/newbdgadmin/addupi.php on line 164
+[07-Jul-2025 15:46:21 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/addupi.php:164
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/addupi.php(164): mysqli_query(NULL, 'SELECT * FROM d...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/addupi.php on line 164
+[07-Jul-2025 15:46:31 Asia/Karachi] PHP Warning:  Undefined variable $con in /home/colo17/public_html/newbdgadmin/addupi.php on line 164
+[07-Jul-2025 15:46:31 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/addupi.php:164
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/addupi.php(164): mysqli_query(NULL, 'SELECT * FROM d...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/addupi.php on line 164
+[07-Jul-2025 15:49:35 Asia/Karachi] PHP Warning:  Undefined variable $con in /home/colo17/public_html/newbdgadmin/addupi.php on line 168
+[07-Jul-2025 15:49:35 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/addupi.php:168
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/addupi.php(168): mysqli_query(NULL, 'SELECT * FROM d...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/addupi.php on line 168
+[07-Jul-2025 15:49:52 Asia/Karachi] PHP Warning:  Undefined variable $con in /home/colo17/public_html/newbdgadmin/addupi.php on line 11
+[07-Jul-2025 15:49:52 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_real_escape_string(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/addupi.php:11
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/addupi.php(11): mysqli_real_escape_string(NULL, 'test@ybl')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/addupi.php on line 11
+[07-Jul-2025 15:51:09 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'value' in 'field list' in /home/colo17/public_html/newbdgadmin/addupi.php:14
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/addupi.php(14): mysqli_query(Object(mysqli), 'INSERT INTO dey...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/addupi.php on line 14
+[07-Jul-2025 15:51:11 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in /home/colo17/public_html/newbdgadmin/addupi.php:168
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/addupi.php(168): mysqli_query(Object(mysqli), 'SELECT * FROM d...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/addupi.php on line 168
+[07-Jul-2025 15:51:19 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'value' in 'field list' in /home/colo17/public_html/newbdgadmin/addupi.php:14
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/addupi.php(14): mysqli_query(Object(mysqli), 'INSERT INTO dey...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/addupi.php on line 14
+[07-Jul-2025 15:54:28 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 28
+[07-Jul-2025 15:54:28 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/colo17/public_html/newbdgadmin/addupi.php:29
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/addupi.php(29): mysqli_query(Object(mysqli), 'UPDATE deyya SE...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/addupi.php on line 29
+[07-Jul-2025 15:55:27 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 28
+[07-Jul-2025 15:55:27 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 32
+[07-Jul-2025 15:55:30 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 28
+[07-Jul-2025 15:55:30 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 32
+[07-Jul-2025 15:55:33 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 28
+[07-Jul-2025 15:55:33 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 32
+[07-Jul-2025 15:55:41 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 28
+[07-Jul-2025 15:55:41 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 32
+[07-Jul-2025 15:57:03 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 28
+[07-Jul-2025 15:57:03 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 32
+[07-Jul-2025 16:01:11 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 28
+[07-Jul-2025 16:01:11 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 32
+[07-Jul-2025 16:01:48 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 28
+[07-Jul-2025 16:01:48 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 32
+[07-Jul-2025 16:02:40 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 27
+[07-Jul-2025 16:02:40 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 31
+[07-Jul-2025 16:02:43 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 27
+[07-Jul-2025 16:02:43 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 31
+[07-Jul-2025 16:03:09 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 28
+[07-Jul-2025 16:03:09 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 32
+[07-Jul-2025 10:34:22 UTC] PHP Parse error:  syntax error, unexpected single-quoted string "<br>", expecting "," or ";" in /home/colo17/public_html/newbdgadmin/addupi.php on line 20
+[07-Jul-2025 10:34:36 UTC] PHP Parse error:  syntax error, unexpected single-quoted string "<br>", expecting "," or ";" in /home/colo17/public_html/newbdgadmin/addupi.php on line 20
+[07-Jul-2025 10:34:40 UTC] PHP Parse error:  syntax error, unexpected single-quoted string "<br>", expecting "," or ";" in /home/colo17/public_html/newbdgadmin/addupi.php on line 20
+[07-Jul-2025 10:35:34 UTC] PHP Parse error:  syntax error, unexpected double-quoted string "<br>", expecting "," or ";" in /home/colo17/public_html/newbdgadmin/addupi.php on line 20
+[07-Jul-2025 10:35:35 UTC] PHP Parse error:  syntax error, unexpected double-quoted string "<br>", expecting "," or ";" in /home/colo17/public_html/newbdgadmin/addupi.php on line 20
+[07-Jul-2025 16:06:20 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 29
+[07-Jul-2025 16:06:20 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 33
+[07-Jul-2025 16:07:31 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 29
+[07-Jul-2025 16:07:31 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 33
+[07-Jul-2025 16:07:37 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 29
+[07-Jul-2025 16:07:37 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 33
+[07-Jul-2025 16:07:40 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 29
+[07-Jul-2025 16:07:40 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 33
+[07-Jul-2025 16:07:43 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 29
+[07-Jul-2025 16:07:43 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 33
+[07-Jul-2025 16:07:45 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 29
+[07-Jul-2025 16:07:45 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 33
+[07-Jul-2025 16:07:47 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 29
+[07-Jul-2025 16:07:47 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 33
+[07-Jul-2025 16:07:48 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 29
+[07-Jul-2025 16:07:48 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/addupi.php on line 33
+[07-Jul-2025 16:13:35 Asia/Karachi] PHP Warning:  Trying to access array offset on value of type null in /home/colo17/public_html/newbdgadmin/addupi.php on line 27
+[07-Jul-2025 16:13:35 Asia/Karachi] PHP Warning:  Trying to access array offset on value of type null in /home/colo17/public_html/newbdgadmin/addupi.php on line 31
+[07-Jul-2025 16:14:41 Asia/Karachi] PHP Warning:  Trying to access array offset on value of type null in /home/colo17/public_html/newbdgadmin/addupi.php on line 27
+[07-Jul-2025 16:38:06 Asia/Karachi] PHP Warning:  Undefined variable $con in /home/colo17/public_html/newbdgadmin/deposit_update.php on line 149
+[07-Jul-2025 16:38:06 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/deposit_update.php:149
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/deposit_update.php(149): mysqli_query(NULL, 'SELECT * FROM `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/deposit_update.php on line 149
+[07-Jul-2025 16:38:41 Asia/Karachi] PHP Warning:  Undefined variable $con in /home/colo17/public_html/newbdgadmin/deposit_update.php on line 149
+[07-Jul-2025 16:38:41 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/deposit_update.php:149
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/deposit_update.php(149): mysqli_query(NULL, 'SELECT * FROM `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/deposit_update.php on line 149
+[07-Jul-2025 16:38:43 Asia/Karachi] PHP Warning:  Undefined variable $con in /home/colo17/public_html/newbdgadmin/deposit_update.php on line 149
+[07-Jul-2025 16:38:43 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/deposit_update.php:149
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/deposit_update.php(149): mysqli_query(NULL, 'SELECT * FROM `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/deposit_update.php on line 149
+[07-Jul-2025 11:40:19 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/dashboard.php on line 3
+[07-Jul-2025 12:12:59 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/wingo1min.php on line 3
+[07-Jul-2025 12:13:21 UTC] PHP Warning:  require(ssp_without_quote_table_deposit.php): Failed to open stream: No such file or directory in /home/colo17/public_html/newbdgadmin/deposit_update_approve.php on line 37
+[07-Jul-2025 12:13:21 UTC] PHP Warning:  require(ssp_without_quote_table_deposit.php): Failed to open stream: No such file or directory in /home/colo17/public_html/newbdgadmin/deposit_update_approve.php on line 37
+[07-Jul-2025 12:13:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'ssp_without_quote_table_deposit.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/colo17/public_html/newbdgadmin/deposit_update_approve.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/deposit_update_approve.php on line 37
+[07-Jul-2025 12:15:53 UTC] PHP Warning:  require(ssp_without_quote_table_deposit.php): Failed to open stream: No such file or directory in /home/colo17/public_html/newbdgadmin/deposit_update_approve.php on line 37
+[07-Jul-2025 12:15:53 UTC] PHP Warning:  require(ssp_without_quote_table_deposit.php): Failed to open stream: No such file or directory in /home/colo17/public_html/newbdgadmin/deposit_update_approve.php on line 37
+[07-Jul-2025 12:15:53 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'ssp_without_quote_table_deposit.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/colo17/public_html/newbdgadmin/deposit_update_approve.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/deposit_update_approve.php on line 37
+[07-Jul-2025 18:01:10 Asia/Karachi] PHP Warning:  Undefined variable $con in /home/colo17/public_html/newbdgadmin/admin_deposit_req.php on line 22
+[07-Jul-2025 18:01:10 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/admin_deposit_req.php:22
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/admin_deposit_req.php(22): mysqli_query(NULL, 'SELECT code FRO...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/admin_deposit_req.php on line 22
+[07-Jul-2025 18:01:53 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'field list' in /home/colo17/public_html/newbdgadmin/admin_deposit_req.php:85
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/admin_deposit_req.php(85): mysqli_query(Object(mysqli), 'UPDATE thevani ...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/admin_deposit_req.php on line 85
+[07-Jul-2025 18:13:17 Asia/Karachi] PHP Warning:  Trying to access array offset on value of type null in /home/colo17/public_html/newbdgadmin/admin_deposit_req.php on line 26
+[07-Jul-2025 18:13:17 Asia/Karachi] PHP Warning:  Trying to access array offset on value of type null in /home/colo17/public_html/newbdgadmin/admin_deposit_req.php on line 59
+[07-Jul-2025 18:15:31 Asia/Karachi] PHP Warning:  Trying to access array offset on value of type null in /home/colo17/public_html/newbdgadmin/admin_deposit_req.php on line 26
+[07-Jul-2025 18:15:31 Asia/Karachi] PHP Warning:  Trying to access array offset on value of type null in /home/colo17/public_html/newbdgadmin/admin_deposit_req.php on line 59
+[07-Jul-2025 13:39:09 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/manage_withdraw.php on line 3
+[07-Jul-2025 19:36:10 Asia/Karachi] PHP Warning:  Undefined array key "payout" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 141
+[07-Jul-2025 19:36:10 Asia/Karachi] PHP Deprecated:  strtoupper(): Passing null to parameter #1 ($string) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 141
+[07-Jul-2025 19:38:45 Asia/Karachi] PHP Warning:  Undefined array key "payout" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 141
+[07-Jul-2025 19:38:45 Asia/Karachi] PHP Deprecated:  strtoupper(): Passing null to parameter #1 ($string) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 141
+[07-Jul-2025 19:38:45 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:38:45 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:40:24 Asia/Karachi] PHP Warning:  Undefined array key "payout" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 141
+[07-Jul-2025 19:40:24 Asia/Karachi] PHP Deprecated:  strtoupper(): Passing null to parameter #1 ($string) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 141
+[07-Jul-2025 19:40:24 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:40:24 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:40:24 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 158
+[07-Jul-2025 19:40:24 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 158
+[07-Jul-2025 19:40:57 Asia/Karachi] PHP Warning:  Undefined array key "payout" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 141
+[07-Jul-2025 19:40:57 Asia/Karachi] PHP Deprecated:  strtoupper(): Passing null to parameter #1 ($string) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 141
+[07-Jul-2025 19:40:57 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:40:57 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:40:57 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 158
+[07-Jul-2025 19:40:57 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 158
+[07-Jul-2025 19:41:45 Asia/Karachi] PHP Warning:  Undefined array key "payout" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 141
+[07-Jul-2025 19:41:45 Asia/Karachi] PHP Deprecated:  strtoupper(): Passing null to parameter #1 ($string) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 141
+[07-Jul-2025 19:41:45 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:41:45 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:41:45 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:41:45 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:41:45 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 162
+[07-Jul-2025 19:41:45 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 162
+[07-Jul-2025 19:48:20 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:48:20 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:48:20 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:48:20 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:48:20 Asia/Karachi] PHP Warning:  Undefined array key "name" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 158
+[07-Jul-2025 19:48:20 Asia/Karachi] PHP Warning:  Undefined array key "bankname" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 159
+[07-Jul-2025 19:48:20 Asia/Karachi] PHP Warning:  Undefined array key "ifsc" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 160
+[07-Jul-2025 19:48:20 Asia/Karachi] PHP Warning:  Undefined array key "account" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 161
+[07-Jul-2025 19:50:45 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:50:45 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:50:45 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:50:45 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:50:45 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php:159
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php(159): number_format('State Bank of I...', 2)
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 159
+[07-Jul-2025 19:50:47 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:50:47 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:50:47 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:50:47 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:50:47 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php:159
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php(159): number_format('State Bank of I...', 2)
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 159
+[07-Jul-2025 14:21:40 UTC] PHP Parse error:  Unmatched ')' in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 159
+[07-Jul-2025 14:22:23 UTC] PHP Parse error:  Unmatched ')' in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 159
+[07-Jul-2025 14:23:06 UTC] PHP Parse error:  Unmatched ')' in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 159
+[07-Jul-2025 19:53:54 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:53:54 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:53:54 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:53:54 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:55:23 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:55:23 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:55:23 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:55:23 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:55:23 Asia/Karachi] PHP Warning:  Undefined array key "status" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 172
+[07-Jul-2025 19:55:23 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 179
+[07-Jul-2025 19:56:19 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:56:19 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:56:19 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:56:19 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:56:19 Asia/Karachi] PHP Warning:  Undefined array key "status" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 172
+[07-Jul-2025 19:56:19 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 179
+[07-Jul-2025 19:57:08 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:57:08 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:57:08 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:57:08 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:57:08 Asia/Karachi] PHP Warning:  Undefined array key "status" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 172
+[07-Jul-2025 19:57:08 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 179
+[07-Jul-2025 19:57:31 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:57:31 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 19:57:31 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:57:31 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 19:57:31 Asia/Karachi] PHP Warning:  Undefined array key "status" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 172
+[07-Jul-2025 19:57:31 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 179
+[07-Jul-2025 14:53:19 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/dashboard.php on line 3
+[07-Jul-2025 14:57:52 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/wingo1min.php on line 3
+[07-Jul-2025 20:28:15 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 20:28:15 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 20:28:15 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 20:28:15 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 20:28:15 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 176
+[07-Jul-2025 20:28:15 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 181
+[07-Jul-2025 20:29:35 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 20:29:35 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 20:29:35 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 20:29:35 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 20:29:35 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 176
+[07-Jul-2025 20:29:35 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 181
+[07-Jul-2025 20:36:33 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 20:36:33 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 20:36:33 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 20:36:33 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 20:36:33 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 177
+[07-Jul-2025 20:36:33 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 182
+[07-Jul-2025 20:42:22 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 20:42:22 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 20:42:22 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 20:42:22 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 20:42:22 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 177
+[07-Jul-2025 20:42:22 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 182
+[07-Jul-2025 20:42:31 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 20:42:31 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 20:42:31 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 20:42:31 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 20:42:31 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 177
+[07-Jul-2025 20:42:31 Asia/Karachi] PHP Warning:  Undefined array key "id" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 182
+[07-Jul-2025 20:46:41 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 20:46:41 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 20:46:41 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 20:46:41 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 21:01:07 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 21:01:07 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 21:01:07 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 21:01:07 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 21:01:31 Asia/Karachi] PHP Warning:  Undefined array key "createdate" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 21:01:31 Asia/Karachi] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 151
+[07-Jul-2025 21:01:31 Asia/Karachi] PHP Warning:  Undefined array key "amount" in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 21:01:31 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/withdrawal-accept-reject.php on line 155
+[07-Jul-2025 21:02:49 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/colo17/public_html/newbdgadmin/manage_withdrawAction.php:18
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/manage_withdrawAction.php(18): mysqli_query(Object(mysqli), 'Update `hintege...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/manage_withdrawAction.php on line 18
+[07-Jul-2025 21:04:31 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'field list' in /home/colo17/public_html/newbdgadmin/manage_withdrawAction.php:18
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/manage_withdrawAction.php(18): mysqli_query(Object(mysqli), 'Update `hintege...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/manage_withdrawAction.php on line 18
+[07-Jul-2025 16:46:15 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/deposit_update.php on line 3
+[07-Jul-2025 17:39:47 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/manage_user.php on line 3
+[07-Jul-2025 23:27:03 Asia/Karachi] PHP Warning:  Undefined variable $con in /home/colo17/public_html/newbdgadmin/manage_userAction.php on line 7
+[07-Jul-2025 23:27:03 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/manage_userAction.php:7
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/manage_userAction.php(7): mysqli_query(NULL, 'Update `shonu_s...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/manage_userAction.php on line 7
+[07-Jul-2025 18:47:30 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/manage_withdraw.php on line 3
+[08-Jul-2025 00:21:03 Asia/Karachi] PHP Warning:  Undefined variable $con in /home/colo17/public_html/newbdgadmin/user-details.php on line 24
+[08-Jul-2025 00:21:03 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/user-details.php:24
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/user-details.php(24): mysqli_query(NULL, 'SELECT sum(kete...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/user-details.php on line 24
+[08-Jul-2025 00:28:58 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'amount' in 'field list' in /home/colo17/public_html/newbdgadmin/user-details.php:40
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/user-details.php(40): mysqli_query(Object(mysqli), 'SELECT sum(amou...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/user-details.php on line 40
+[08-Jul-2025 00:49:37 Asia/Karachi] PHP Warning:  Undefined variable $con in /home/colo17/public_html/newbdgadmin/user-details.php on line 44
+[08-Jul-2025 00:49:37 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/user-details.php:44
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/user-details.php(44): mysqli_query(NULL, 'SELECT * FROM `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/user-details.php on line 44
+[08-Jul-2025 00:50:03 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 251
+[08-Jul-2025 00:52:25 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 251
+[08-Jul-2025 00:57:44 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 251
+[08-Jul-2025 00:58:10 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 251
+[08-Jul-2025 00:58:21 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 210
+[08-Jul-2025 00:58:21 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 214
+[08-Jul-2025 00:58:21 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 218
+[08-Jul-2025 01:04:33 Asia/Karachi] PHP Warning:  Undefined variable $con in /home/colo17/public_html/newbdgadmin/user-details.php on line 46
+[08-Jul-2025 01:04:33 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/user-details.php:46
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/user-details.php(46): mysqli_query(NULL, 'SELECT * FROM `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/user-details.php on line 46
+[08-Jul-2025 01:05:17 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'order clause' in /home/colo17/public_html/newbdgadmin/user-details.php:46
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/user-details.php(46): mysqli_query(Object(mysqli), 'SELECT * FROM `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/user-details.php on line 46
+[08-Jul-2025 01:05:50 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'order clause' in /home/colo17/public_html/newbdgadmin/user-details.php:46
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/user-details.php(46): mysqli_query(Object(mysqli), 'SELECT * FROM `...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/user-details.php on line 46
+[08-Jul-2025 01:06:21 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 253
+[08-Jul-2025 01:08:16 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 253
+[08-Jul-2025 01:15:23 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 255
+[08-Jul-2025 01:16:25 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 255
+[08-Jul-2025 01:23:37 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 266
+[08-Jul-2025 01:23:59 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 221
+[08-Jul-2025 01:23:59 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 229
+[08-Jul-2025 01:23:59 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 266
+[08-Jul-2025 01:24:10 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 225
+[08-Jul-2025 01:24:10 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 229
+[08-Jul-2025 01:24:10 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 266
+[08-Jul-2025 01:24:10 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 266
+[07-Jul-2025 19:54:43 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/dashboard.php on line 3
+[08-Jul-2025 01:27:31 Asia/Karachi] PHP Warning:  Trying to access array offset on value of type null in /home/colo17/public_html/newbdgadmin/admin_deposit_req.php on line 26
+[08-Jul-2025 01:27:31 Asia/Karachi] PHP Warning:  Trying to access array offset on value of type null in /home/colo17/public_html/newbdgadmin/admin_deposit_req.php on line 59
+[07-Jul-2025 20:38:04 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/wingo1min.php on line 3
+[07-Jul-2025 21:22:12 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/deposit_update.php on line 3
+[08-Jul-2025 02:53:19 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 225
+[08-Jul-2025 02:53:19 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 229
+[08-Jul-2025 02:53:19 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 266
+[08-Jul-2025 02:53:19 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 266
+[08-Jul-2025 02:53:19 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 266
+[08-Jul-2025 02:54:04 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 217
+[08-Jul-2025 02:54:04 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 221
+[08-Jul-2025 02:54:04 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 225
+[08-Jul-2025 02:54:04 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 229
+[08-Jul-2025 03:22:49 Asia/Karachi] PHP Warning:  Undefined variable $conn in /home/colo17/public_html/newbdgadmin/dashboard.php on line 87
+[08-Jul-2025 03:22:49 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/dashboard.php:87
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/dashboard.php(87): mysqli_query(NULL, 'SELECT count(*)...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/dashboard.php on line 87
+[08-Jul-2025 03:25:04 Asia/Karachi] PHP Warning:  Undefined variable $conn in /home/colo17/public_html/newbdgadmin/dashboard.php on line 87
+[08-Jul-2025 03:25:04 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/dashboard.php:87
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/dashboard.php(87): mysqli_query(NULL, 'SELECT count(*)...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/dashboard.php on line 87
+[08-Jul-2025 03:25:06 Asia/Karachi] PHP Warning:  Undefined variable $conn in /home/colo17/public_html/newbdgadmin/dashboard.php on line 87
+[08-Jul-2025 03:25:06 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/dashboard.php:87
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/dashboard.php(87): mysqli_query(NULL, 'SELECT count(*)...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/dashboard.php on line 87
+[08-Jul-2025 03:27:18 Asia/Karachi] PHP Warning:  Undefined variable $conn in /home/colo17/public_html/newbdgadmin/dashboard.php on line 87
+[08-Jul-2025 03:27:18 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/dashboard.php:87
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/dashboard.php(87): mysqli_query(NULL, 'SELECT count(*)...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/dashboard.php on line 87
+[08-Jul-2025 03:37:52 Asia/Karachi] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in /home/colo17/public_html/newbdgadmin/dashboard.php:133
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/dashboard.php(133): mysqli_query(Object(mysqli), 'SELECT sum(mott...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/dashboard.php on line 133
+[08-Jul-2025 03:39:35 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 03:42:13 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 03:43:25 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 03:46:02 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 03:46:09 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 03:46:25 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[07-Jul-2025 22:18:11 UTC] PHP Parse error:  syntax error, unexpected token "echo" in /home/colo17/public_html/newbdgadmin/dashboard.php on line 189
+[08-Jul-2025 03:49:30 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 03:49:51 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 03:52:59 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 03:52:59 Asia/Karachi] PHP Warning:  Undefined variable $con in /home/colo17/public_html/newbdgadmin/dashboard.php on line 211
+[08-Jul-2025 03:52:59 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/colo17/public_html/newbdgadmin/dashboard.php:211
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/dashboard.php(211): mysqli_query(NULL, 'SELECT  sum(mot...')
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/dashboard.php on line 211
+[08-Jul-2025 03:53:45 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 03:54:13 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 03:54:20 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 03:56:35 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 03:58:22 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 03:59:13 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:01:03 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:01:30 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:01:41 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:13:05 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:13:05 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, array given in /home/colo17/public_html/newbdgadmin/dashboard.php:338
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/dashboard.php(338): number_format(Array)
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/dashboard.php on line 338
+[08-Jul-2025 04:13:17 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:13:17 Asia/Karachi] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, array given in /home/colo17/public_html/newbdgadmin/dashboard.php:338
+Stack trace:
+#0 /home/colo17/public_html/newbdgadmin/dashboard.php(338): number_format(Array)
+#1 {main}
+  thrown in /home/colo17/public_html/newbdgadmin/dashboard.php on line 338
+[08-Jul-2025 04:13:27 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 221
+[08-Jul-2025 04:13:27 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 229
+[08-Jul-2025 04:13:27 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 266
+[08-Jul-2025 04:13:31 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 221
+[08-Jul-2025 04:13:31 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 225
+[08-Jul-2025 04:13:31 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 229
+[08-Jul-2025 04:14:55 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:15:39 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:15:41 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:17:12 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:17:12 Asia/Karachi] PHP Warning:  Trying to access array offset on value of type int in /home/colo17/public_html/newbdgadmin/dashboard.php on line 338
+[08-Jul-2025 04:17:12 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 338
+[08-Jul-2025 04:17:15 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:17:15 Asia/Karachi] PHP Warning:  Trying to access array offset on value of type int in /home/colo17/public_html/newbdgadmin/dashboard.php on line 338
+[08-Jul-2025 04:17:15 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 338
+[08-Jul-2025 04:18:48 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:21:38 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:21:40 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:21:42 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:22:25 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:22:35 Asia/Karachi] PHP Warning:  Trying to access array offset on value of type int in /home/colo17/public_html/newbdgadmin/user-details.php on line 217
+[08-Jul-2025 04:22:35 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 217
+[08-Jul-2025 04:22:35 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 266
+[08-Jul-2025 04:22:48 Asia/Karachi] PHP Warning:  Trying to access array offset on value of type int in /home/colo17/public_html/newbdgadmin/user-details.php on line 217
+[08-Jul-2025 04:22:48 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 217
+[08-Jul-2025 04:22:48 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 266
+[08-Jul-2025 04:23:22 Asia/Karachi] PHP Warning:  Trying to access array offset on value of type int in /home/colo17/public_html/newbdgadmin/user-details.php on line 217
+[08-Jul-2025 04:23:22 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 217
+[08-Jul-2025 04:23:22 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 266
+[08-Jul-2025 04:24:03 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 266
+[08-Jul-2025 04:24:20 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:24:34 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:29:11 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:30:11 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 04:52:58 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 03:51:10 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/5d3min.php on line 3
+[08-Jul-2025 04:24:44 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/dashboard.php on line 3
+[08-Jul-2025 09:54:44 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 09:55:00 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 09:56:07 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 09:56:16 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 05:57:37 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/manage_user.php on line 3
+[08-Jul-2025 11:27:55 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 11:28:25 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 11:28:40 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 11:29:01 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[08-Jul-2025 07:20:27 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/addtelegram.php on line 3
+[08-Jul-2025 09:35:37 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/user-details.php on line 3
+[08-Jul-2025 15:05:37 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 225
+[08-Jul-2025 15:05:37 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 229
+[08-Jul-2025 15:05:37 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 266
+[08-Jul-2025 15:05:37 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 266
+[08-Jul-2025 15:05:37 Asia/Karachi] PHP Deprecated:  round(): Passing null to parameter #1 ($num) of type int|float is deprecated in /home/colo17/public_html/newbdgadmin/user-details.php on line 266
+[08-Jul-2025 09:35:38 UTC] PHP Warning:  Undefined array key "unohs" in /home/colo17/public_html/newbdgadmin/dashboard.php on line 3
+[08-Jul-2025 15:05:38 Asia/Karachi] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/colo17/public_html/newbdgadmin/dashboard.php on line 139
+[03-Feb-2025 21:29:47 Asia/Karachi] Gateway Error: null
+[03-Feb-2025 21:29:47 Asia/Karachi] Gateway Error: null
+[03-Feb-2025 21:30:03 Asia/Karachi] Gateway Error: null
+[03-Feb-2025 21:45:17 Asia/Karachi] Gateway Error: null
+[03-Feb-2025 21:45:18 Asia/Karachi] Gateway Error: null
+[03-Feb-2025 21:45:18 Asia/Karachi] Gateway Error: null
+[03-Feb-2025 21:46:14 Asia/Karachi] Gateway Error: null
+[03-Feb-2025 21:55:29 Asia/Karachi] Gateway Error: null
+[03-Feb-2025 22:03:03 Asia/Karachi] Gateway Error: null
+[28-May-2025 09:30:46 UTC] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 3
+[28-May-2025 14:30:46 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/compass.php on line 2
+[28-May-2025 14:30:46 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 4
+[28-May-2025 14:30:46 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 5
+[28-May-2025 14:30:46 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 6
+[28-May-2025 14:30:46 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 7
+[28-May-2025 14:30:46 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 8
+[28-May-2025 14:30:46 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 9
+[28-May-2025 14:30:46 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 10
+[28-May-2025 14:30:46 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 83
+[28-May-2025 14:30:46 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/dashboard.php on line 85
+[28-May-2025 12:09:00 UTC] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 3
+[28-May-2025 17:09:00 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/compass.php on line 2
+[28-May-2025 17:09:00 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 4
+[28-May-2025 17:09:00 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 5
+[28-May-2025 17:09:00 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 6
+[28-May-2025 17:09:00 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 7
+[28-May-2025 17:09:00 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 8
+[28-May-2025 17:09:00 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 9
+[28-May-2025 17:09:00 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 10
+[28-May-2025 17:09:00 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 83
+[28-May-2025 17:09:00 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/dashboard.php on line 85
+[28-May-2025 12:09:44 UTC] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 3
+[28-May-2025 17:09:44 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/compass.php on line 2
+[28-May-2025 17:09:44 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 4
+[28-May-2025 17:09:44 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 5
+[28-May-2025 17:09:44 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 6
+[28-May-2025 17:09:44 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 7
+[28-May-2025 17:09:44 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 8
+[28-May-2025 17:09:44 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 9
+[28-May-2025 17:09:44 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 10
+[28-May-2025 17:09:44 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 83
+[28-May-2025 17:09:44 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/dashboard.php on line 85
+[28-May-2025 12:09:56 UTC] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 3
+[28-May-2025 17:09:56 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/compass.php on line 2
+[28-May-2025 17:09:56 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 4
+[28-May-2025 17:09:56 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 5
+[28-May-2025 17:09:56 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 6
+[28-May-2025 17:09:56 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 7
+[28-May-2025 17:09:56 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 8
+[28-May-2025 17:09:56 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 9
+[28-May-2025 17:09:56 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 10
+[28-May-2025 17:09:56 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 83
+[28-May-2025 17:09:56 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/dashboard.php on line 85
+[28-May-2025 12:14:29 UTC] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 3
+[28-May-2025 17:14:29 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/compass.php on line 2
+[28-May-2025 17:14:29 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 4
+[28-May-2025 17:14:29 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 5
+[28-May-2025 17:14:29 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 6
+[28-May-2025 17:14:29 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 7
+[28-May-2025 17:14:29 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 8
+[28-May-2025 17:14:29 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 9
+[28-May-2025 17:14:29 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 10
+[28-May-2025 17:14:29 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 83
+[28-May-2025 17:14:29 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/dashboard.php on line 85
+[28-May-2025 12:22:06 UTC] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 3
+[28-May-2025 17:22:06 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/compass.php on line 2
+[28-May-2025 17:22:06 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 4
+[28-May-2025 17:22:06 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 5
+[28-May-2025 17:22:06 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 6
+[28-May-2025 17:22:06 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 7
+[28-May-2025 17:22:06 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 8
+[28-May-2025 17:22:06 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 9
+[28-May-2025 17:22:06 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 10
+[28-May-2025 17:22:06 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 83
+[28-May-2025 17:22:06 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/dashboard.php on line 85
+[28-May-2025 12:22:14 UTC] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 3
+[28-May-2025 17:22:14 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/compass.php on line 2
+[28-May-2025 17:22:14 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 4
+[28-May-2025 17:22:14 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 5
+[28-May-2025 17:22:14 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 6
+[28-May-2025 17:22:14 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 7
+[28-May-2025 17:22:14 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 8
+[28-May-2025 17:22:14 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 9
+[28-May-2025 17:22:14 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 10
+[28-May-2025 17:22:14 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 83
+[28-May-2025 17:22:14 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/dashboard.php on line 85
+[28-May-2025 12:28:36 UTC] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 3
+[28-May-2025 17:28:36 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/compass.php on line 2
+[28-May-2025 17:28:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 4
+[28-May-2025 17:28:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 5
+[28-May-2025 17:28:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 6
+[28-May-2025 17:28:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 7
+[28-May-2025 17:28:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 8
+[28-May-2025 17:28:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 9
+[28-May-2025 17:28:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 10
+[28-May-2025 17:28:36 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 83
+[28-May-2025 17:28:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/dashboard.php on line 85
+[28-May-2025 12:31:28 UTC] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 3
+[28-May-2025 17:31:28 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/compass.php on line 2
+[28-May-2025 17:31:28 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 4
+[28-May-2025 17:31:28 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 5
+[28-May-2025 17:31:28 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 6
+[28-May-2025 17:31:28 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 7
+[28-May-2025 17:31:28 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 8
+[28-May-2025 17:31:28 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 9
+[28-May-2025 17:31:28 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 10
+[28-May-2025 17:31:28 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 83
+[28-May-2025 17:31:28 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/dashboard.php on line 85
+[28-May-2025 12:32:35 UTC] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 3
+[28-May-2025 17:32:35 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/compass.php on line 2
+[28-May-2025 17:32:35 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 4
+[28-May-2025 17:32:35 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 5
+[28-May-2025 17:32:35 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 6
+[28-May-2025 17:32:35 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 7
+[28-May-2025 17:32:35 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 8
+[28-May-2025 17:32:35 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 9
+[28-May-2025 17:32:35 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 10
+[28-May-2025 17:32:35 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 83
+[28-May-2025 17:32:35 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/dashboard.php on line 85
+[28-May-2025 12:34:06 UTC] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 3
+[28-May-2025 17:34:06 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/compass.php on line 2
+[28-May-2025 17:34:06 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 4
+[28-May-2025 17:34:06 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 5
+[28-May-2025 17:34:06 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 6
+[28-May-2025 17:34:06 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 7
+[28-May-2025 17:34:06 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 8
+[28-May-2025 17:34:06 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 9
+[28-May-2025 17:34:06 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 10
+[28-May-2025 17:34:06 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 83
+[28-May-2025 17:34:06 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/dashboard.php on line 85
+[28-May-2025 12:47:58 UTC] PHP Parse error:  syntax error, unexpected '{' in /home/paybijoy/public_html/evenvessis/teamdayreport.php on line 17
+[28-May-2025 12:53:19 UTC] PHP Parse error:  syntax error, unexpected '{' in /home/paybijoy/public_html/evenvessis/teamdayreport.php on line 17
+[28-May-2025 13:10:36 UTC] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 3
+[28-May-2025 18:10:36 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/compass.php on line 2
+[28-May-2025 18:10:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 4
+[28-May-2025 18:10:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 5
+[28-May-2025 18:10:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 6
+[28-May-2025 18:10:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 7
+[28-May-2025 18:10:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 8
+[28-May-2025 18:10:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 9
+[28-May-2025 18:10:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 10
+[28-May-2025 18:10:36 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 83
+[28-May-2025 18:10:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/dashboard.php on line 85
+[30-May-2025 14:35:17 UTC] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 3
+[30-May-2025 19:35:17 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/compass.php on line 2
+[30-May-2025 19:35:17 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 4
+[30-May-2025 19:35:17 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 5
+[30-May-2025 19:35:17 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 6
+[30-May-2025 19:35:17 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 7
+[30-May-2025 19:35:17 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 8
+[30-May-2025 19:35:17 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 9
+[30-May-2025 19:35:17 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/compass.php on line 10
+[30-May-2025 19:35:17 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/paybijoy/public_html/evenvessis/dashboard.php on line 83
+[30-May-2025 19:35:17 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/paybijoy/public_html/evenvessis/dashboard.php on line 85
+[17-Jun-2025 13:16:35 UTC] PHP Parse error:  syntax error, unexpected '{' in /home/xbetsite/public_html/admin/teamdayreport.php on line 17
+[17-Jun-2025 13:16:37 UTC] PHP Parse error:  syntax error, unexpected '{' in /home/xbetsite/public_html/admin/teamdayreport.php on line 17
+[17-Jun-2025 13:16:38 UTC] PHP Parse error:  syntax error, unexpected '{' in /home/xbetsite/public_html/admin/teamdayreport.php on line 17
+[17-Jun-2025 14:05:25 UTC] PHP Parse error:  syntax error, unexpected '{' in /home/xbetsite/public_html/admin/teamdayreport.php on line 17
+[17-Jun-2025 14:06:40 UTC] PHP Parse error:  syntax error, unexpected '{' in /home/xbetsite/public_html/admin/teamdayreport.php on line 17
+[19-Jun-2025 14:55:36 UTC] PHP Notice:  Undefined index: unohs in /home/xbetsite/public_html/admin/k31min.php on line 3
+[19-Jun-2025 19:55:36 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/xbetsite/public_html/admin/compass.php on line 2
+[19-Jun-2025 19:55:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 4
+[19-Jun-2025 19:55:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 5
+[19-Jun-2025 19:55:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 6
+[19-Jun-2025 19:55:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 7
+[19-Jun-2025 19:55:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 8
+[19-Jun-2025 19:55:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 9
+[19-Jun-2025 19:55:36 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 10
+[19-Jun-2025 16:22:26 UTC] PHP Parse error:  syntax error, unexpected '{' in /home/xbetsite/public_html/admin/teamdayreport.php on line 17
+[19-Jun-2025 16:51:17 UTC] PHP Notice:  Undefined index: unohs in /home/xbetsite/public_html/admin/deposit_update.php on line 3
+[19-Jun-2025 21:51:17 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/xbetsite/public_html/admin/compass.php on line 2
+[19-Jun-2025 21:51:17 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 4
+[19-Jun-2025 21:51:17 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 5
+[19-Jun-2025 21:51:17 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 6
+[19-Jun-2025 21:51:17 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 7
+[19-Jun-2025 21:51:17 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 8
+[19-Jun-2025 21:51:17 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 9
+[19-Jun-2025 21:51:17 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 10
+[19-Jun-2025 21:51:42 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/admin_deposit_req.php on line 26
+[19-Jun-2025 21:51:54 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/admin_deposit_req.php on line 26
+[19-Jun-2025 21:51:55 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/admin_deposit_req.php on line 26
+[19-Jun-2025 21:51:55 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/admin_deposit_req.php on line 26
+[20-Jun-2025 06:46:00 UTC] PHP Notice:  Undefined index: unohs in /home/xbetsite/public_html/admin/dashboard.php on line 3
+[20-Jun-2025 11:46:00 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/xbetsite/public_html/admin/compass.php on line 2
+[20-Jun-2025 11:46:00 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 4
+[20-Jun-2025 11:46:00 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 5
+[20-Jun-2025 11:46:00 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 6
+[20-Jun-2025 11:46:00 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 7
+[20-Jun-2025 11:46:00 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 8
+[20-Jun-2025 11:46:00 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 9
+[20-Jun-2025 11:46:00 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 10
+[20-Jun-2025 11:46:00 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/xbetsite/public_html/admin/dashboard.php on line 83
+[20-Jun-2025 11:46:00 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/dashboard.php on line 85
+[25-Jun-2025 06:54:22 UTC] PHP Notice:  Undefined index: unohs in /home/xbetsite/public_html/admin/dashboard.php on line 3
+[25-Jun-2025 11:54:22 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/xbetsite/public_html/admin/compass.php on line 2
+[25-Jun-2025 11:54:22 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 4
+[25-Jun-2025 11:54:22 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 5
+[25-Jun-2025 11:54:22 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 6
+[25-Jun-2025 11:54:22 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 7
+[25-Jun-2025 11:54:22 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 8
+[25-Jun-2025 11:54:22 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 9
+[25-Jun-2025 11:54:22 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 10
+[25-Jun-2025 11:54:22 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/xbetsite/public_html/admin/dashboard.php on line 83
+[25-Jun-2025 11:54:22 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/dashboard.php on line 85
+[25-Jun-2025 07:35:14 UTC] PHP Notice:  Undefined index: unohs in /home/xbetsite/public_html/admin/dashboard.php on line 3
+[25-Jun-2025 12:35:14 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/xbetsite/public_html/admin/compass.php on line 2
+[25-Jun-2025 12:35:14 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 4
+[25-Jun-2025 12:35:14 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 5
+[25-Jun-2025 12:35:14 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 6
+[25-Jun-2025 12:35:14 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 7
+[25-Jun-2025 12:35:14 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 8
+[25-Jun-2025 12:35:14 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 9
+[25-Jun-2025 12:35:14 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 10
+[25-Jun-2025 12:35:14 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/xbetsite/public_html/admin/dashboard.php on line 83
+[25-Jun-2025 12:35:14 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/dashboard.php on line 85
+[28-Jun-2025 13:08:22 UTC] PHP Notice:  Undefined index: unohs in /home/xbetsite/public_html/admin/dashboard.php on line 3
+[28-Jun-2025 18:08:22 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/xbetsite/public_html/admin/compass.php on line 2
+[28-Jun-2025 18:08:22 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 4
+[28-Jun-2025 18:08:22 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 5
+[28-Jun-2025 18:08:22 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 6
+[28-Jun-2025 18:08:22 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 7
+[28-Jun-2025 18:08:22 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 8
+[28-Jun-2025 18:08:22 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 9
+[28-Jun-2025 18:08:22 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/compass.php on line 10
+[28-Jun-2025 18:08:22 Asia/Karachi] PHP Notice:  Undefined index: unohs in /home/xbetsite/public_html/admin/dashboard.php on line 83
+[28-Jun-2025 18:08:22 Asia/Karachi] PHP Notice:  Trying to access array offset on value of type null in /home/xbetsite/public_html/admin/dashboard.php on line 85

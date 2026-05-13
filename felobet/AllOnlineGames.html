@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>All Games</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body { font-family: Arial; background: #000; color: #fff; padding: 20px; }
+    #userinfo { position: fixed; top: 10px; right: 10px; background: #1e1e1e; padding: 10px 20px; border-radius: 6px; }
+    .game { background: #222; margin: 10px 0; padding: 10px; border-radius: 5px; cursor: pointer; }
+    .game:hover { background: #333; }
+    .game img { width: 100px; border-radius: 4px; margin-top: 5px; display: block; }
+  </style>
+</head>
+<body>
+
+  <div id="userinfo">Loading...</div>
+  <h2>All Games</h2>
+  <div id="games">Loading games...</div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+  <script>
+    const token = localStorage.getItem("token");
+    const API_BASE = "https://bet444.top/apifolder/api/webapi";
+
+    async function fetchUserInfo() {
+      const random = "123456";
+      const payload = {
+        language: 1,
+        random,
+        timestamp: Date.now(),
+        signature: CryptoJS.MD5(JSON.stringify({ language: 1, random })).toString().toUpperCase()
+      };
+
+      try {
+        const res = await fetch(`${API_BASE}/GetUserInfo.php`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer " + token
+          },
+          body: JSON.stringify(payload)
+        });
+
+        const data = await res.json();
+        if (data.code === 0 && data.data) {
+          const name = data.data.userName || "User";
+          const balance = data.data.amount ?? "0.00";
+          document.getElementById("userinfo").textContent = `${name} | ₹${balance}`;
+        } else {
+          document.getElementById("userinfo").textContent = `⚠️ ${data.msg || "Login required"}`;
+        }
+      } catch (err) {
+        console.error("User Fetch Error", err);
+        document.getElementById("userinfo").textContent = "⚠️ Error loading user";
+      }
+    }
+
+    async function fetchGames() {
+      const gamesDiv = document.getElementById("games");
+      try {
+        const res = await fetch(`${API_BASE}/GetThirdGameList.php`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ type: 2 })
+        });
+
+        const data = await res.json();
+        if (data.code === 0 && Array.isArray(data.data)) {
+          if (data.data.length === 0) {
+            gamesDiv.innerHTML = "No games found.";
+          } else {
+            gamesDiv.innerHTML = data.data.map(game => {
+              const name = game.gameNameEn || game.name || "Untitled";
+              const image = game.imgUrl || game.icon || "";
+              const gameCode = game.gameCode || game.id || "-";
+              const vendor = game.vendorCode || "-";
+
+              return `
+                <div class="game" onclick="openGame('${vendor}', '${gameCode}')">
+                  <strong>${name}</strong><br/>
+                  ID: ${gameCode}<br/>
+                  Vendor: ${vendor}<br/>
+                  ${image ? `<img src="${image}" alt="${name}" />` : ""}
+                </div>
+              `;
+            }).join("");
+          }
+        } else {
+          gamesDiv.innerHTML = "⚠️ Failed to load games.";
+        }
+      } catch (err) {
+        console.error("Game Fetch Error", err);
+        gamesDiv.innerHTML = "⚠️ Error fetching game list.";
+      }
+    }
+
+    async function openGame(vendorCode, gameCode) {
+      try {
+        const payload = { vendorCode, gameCode };
+        const res = await fetch(`${API_BASE}/GetGameUrl.php`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer " + token
+          },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        if (data.code === 0 && data.data && data.data.url) {
+          window.open(data.data.url, "_blank");
+        } else {
+          alert("❌ Game URL not found.");
+        }
+      } catch (err) {
+        console.error("Open Game Error", err);
+        alert("❌ Failed to open game.");
+      }
+    }
+
+    fetchUserInfo();
+    fetchGames();
+  </script>
+</body>
+</html>

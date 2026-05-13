@@ -1,0 +1,7 @@
+[11-Jun-2025 13:22:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'fmyaeusu_777'@'localhost' (using password: YES) in /home/swchcpra/public_html/apifolder/api/webapi/devil/devil.php:8
+Stack trace:
+#0 /home/swchcpra/public_html/apifolder/api/webapi/devil/devil.php(8): mysqli->__construct('localhost', 'fmyaeusu_777', 'fmyaeusu_777', 'fmyaeusu_777')
+#1 /home/swchcpra/public_html/apifolder/api/webapi/devil/auth.php(14): getDBConnection()
+#2 /home/swchcpra/public_html/apifolder/api/webapi/devil/auth.php(56): handleAuthRequest(Array)
+#3 {main}
+  thrown in /home/swchcpra/public_html/apifolder/api/webapi/devil/devil.php on line 8

@@ -1,0 +1,38 @@
+[2025-07-17 13:18:57] Action accept on withdraw ID 4
+[2025-07-17 13:18:57] User 84148, Serial W2025071617526885785842, Amount 260.00
+[2025-07-17 13:18:57] Gateway: NovaPay
+[2025-07-17 13:18:57] Acct: RAHUL / 4549001700105127 / IFSC PUNB0454900 / Bank  / Phone 919664122034
+[2025-07-17 13:18:57] Withdraw payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYOUTW2025071617526885785842","amount":"260.00","callbackUrl":"https:\/\/bet444.top\/admin\/NovaPay_Notify.php","account":"4549001700105127","ifsc":"PUNB0454900","accountPhone":"919664122034","personName":"RAHUL","sign":"14A15B919710B88E01FD710E4A24E1CA"}
+[2025-07-17 13:18:59] NovaPay withdraw resp: {"code":403,"data":null,"msg":"IP: 2a02:4780:11:1234::fc not allowed"}
+[2025-07-17 13:18:59] Error response: Array
+(
+    [code] => 403
+    [data] => 
+    [msg] => IP: 2a02:4780:11:1234::fc not allowed
+)
+
+[2025-07-17 13:18:59] Action accept on withdraw ID 4
+[2025-07-17 13:18:59] User 84148, Serial W2025071617526885785842, Amount 260.00
+[2025-07-17 13:18:59] Gateway: NovaPay
+[2025-07-17 13:18:59] Acct: RAHUL / 4549001700105127 / IFSC PUNB0454900 / Bank  / Phone 919664122034
+[2025-07-17 13:18:59] Withdraw payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYOUTW2025071617526885785842","amount":"260.00","callbackUrl":"https:\/\/bet444.top\/admin\/NovaPay_Notify.php","account":"4549001700105127","ifsc":"PUNB0454900","accountPhone":"919664122034","personName":"RAHUL","sign":"14A15B919710B88E01FD710E4A24E1CA"}
+[2025-07-17 13:33:53] Action accept on withdraw ID 4
+[2025-07-17 13:33:53] User 84148, Serial W2025071617526885785842, Amount 260.00
+[2025-07-17 13:33:53] Gateway: NovaPay
+[2025-07-17 13:33:53] Acct: RAHUL / 4549001700105127 / IFSC PUNB0454900 / Bank  / Phone 919664122034
+[2025-07-17 13:33:53] Withdraw payload: {"merchantId":"MCH504","merchantKey":"ce66efa0bbc0e0c884cb8461b535b754","orderId":"PAYOUTW2025071617526885785842","amount":"260.00","callbackUrl":"https:\/\/bet444.top\/admin\/NovaPay_Notify.php","account":"4549001700105127","ifsc":"PUNB0454900","accountPhone":"919664122034","personName":"RAHUL","sign":"14A15B919710B88E01FD710E4A24E1CA"}
+[2025-07-17 13:33:54] NovaPay withdraw resp: {"code":1000,"data":{"orderId":"PAYOUTW2025071617526885785842","amount":"260.00","commission":16.4,"netAmount":276.4},"msg":"success"}
+[2025-07-17 13:33:54] Error response: Array
+(
+    [code] => 1000
+    [data] => Array
+        (
+            [orderId] => PAYOUTW2025071617526885785842
+            [amount] => 260.00
+            [commission] => 16.4
+            [netAmount] => 276.4
+        )
+
+    [msg] => success
+)
+

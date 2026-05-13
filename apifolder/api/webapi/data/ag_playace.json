@@ -1,0 +1,311 @@
+{
+    "gameCustomTypeLists": [],
+    "gameLists": [
+        {
+            "gameNameEn": "XIN Egame Plaza",
+            "gameID": "70866ed1d10f8c69fcba70a2c49df5f8",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-777Diamonds.png"
+        },
+        {
+            "gameNameEn": "Wild Koi",
+            "gameID": "78394335fc08825a6308352060c71477",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-BlessingOfShiva.png"
+        },
+        {
+            "gameNameEn": "Royal Gems",
+            "gameID": "419e555db225a2da33f8fd70a4b21abf",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-AngryOlympusplus.png"
+        },
+        {
+            "gameNameEn": "Pirates Ahoy!",
+            "gameID": "5850f48665162c896a75603cefb68239",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/777res.png"
+        },
+        {
+            "gameNameEn": "Animal Fun Park",
+            "gameID": "bd5710e6eea38fd01b1c6ee070faaaa7",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/GoldRushMaster.png"
+        },
+        {
+            "gameNameEn": "Treasure Party",
+            "gameID": "c469f380f290232fe6900144c05eadfb",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/CardSlots.png"
+        },
+        {
+            "gameNameEn": "Lucky Express",
+            "gameID": "708865060caa7d2df743eac11c3f4cf5",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-AgeofSteam.png"
+        },
+        {
+            "gameNameEn": "Kong Invasion",
+            "gameID": "3a6096455a8aad592c23da2ad11452d8",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-Aladdin.png"
+        },
+        {
+            "gameNameEn": "Wild Gods",
+            "gameID": "30fd4ec4f7dff7e3cc3a97317786988c",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-MoneyTree.png"
+        },
+        {
+            "gameNameEn": "Gold Class Deluxe",
+            "gameID": "d1c1e466b33cf410bcb3bac87109dd8c",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-BengalTiger.png"
+        },
+        {
+            "gameNameEn": "Lucky Riches",
+            "gameID": "1305a66e13e01e220c7174d0a63d31bc",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-Ganesha.png"
+        },
+        {
+            "gameNameEn": "Mermaid Treasure",
+            "gameID": "bf0f661ef7e3913c683733288d82ec23",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-FortuneWild.png"
+        },
+        {
+            "gameNameEn": "Beast Party",
+            "gameID": "1ffeeff1187bf1e37b6c48e248ae6259",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-Phoenix.png"
+        },
+        {
+            "gameNameEn": "Bingo Slot",
+            "gameID": "c68b600f660bf3ce16b99ecda3d78600",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-Athena.png"
+        },
+        {
+            "gameNameEn": "Kung Fu All Stars",
+            "gameID": "4ab8f4a421d220024f5ef523d4157f21",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-TempleOfZeus.png"
+        },
+        {
+            "gameNameEn": "Bao Zu Po",
+            "gameID": "d099fd9bdbfaf7dc0e38bb17200b0e1f",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-MajiongWays4.png"
+        },
+        {
+            "gameNameEn": "Sex and Zen",
+            "gameID": "0a24ae00ed024694a2b6634462904782",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-PenaltyShootout.png"
+        },
+        {
+            "gameNameEn": "Ace Heist",
+            "gameID": "33212be7ef2ff23220a19f28c4b74e35",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-Egypt-jewel.png"
+        },
+        {
+            "gameNameEn": "Golden Dragon",
+            "gameID": "47599071028717716a5862e260875067",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-DragonsRivalry.png"
+        },
+        {
+            "gameNameEn": "Lucha Heroes",
+            "gameID": "9f9f0d2472d19dd4876b3515a2be5862",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-Classic777.png"
+        },
+        {
+            "gameNameEn": "The Nutcracker",
+            "gameID": "cebac9092d4b42d95d8d0451814514cb",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-TycoonPig.png"
+        },
+        {
+            "gameNameEn": "Temple Raider",
+            "gameID": "04a27729ee06289e84a551e53e57437f",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-ProsperousTree.png"
+        },
+        {
+            "gameNameEn": "Vegas Vegas",
+            "gameID": "c0f251e99f38f32552cfdb0ec2be9fac",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-Super777.png"
+        },
+        {
+            "gameNameEn": "Ultra Shift",
+            "gameID": "22850c724b3b842b8ec88b4e335ea788",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-Xiyouji.png"
+        },
+        {
+            "gameNameEn": "Sushi Nights",
+            "gameID": "8072d6d6852a99754309f66f4eb4456f",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-LockMary.png"
+        },
+        {
+            "gameNameEn": "Peking Opera",
+            "gameID": "16d9e22e812618aac9cd26e29c4e36cc",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-BeerFestival.png"
+        },
+        {
+            "gameNameEn": "Steampunk War",
+            "gameID": "41ddfacba068bed9ff7342c1934db3cb",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-Cleopatra.png"
+        },
+        {
+            "gameNameEn": "Sexy Succubus",
+            "gameID": "6d47c3cc603ea2cfad418bc4b6186c8d",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-India.png"
+        },
+        {
+            "gameNameEn": "One Percenter",
+            "gameID": "e88f7501cbad92d883487cca0732e2e6",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/SlotsGhostBride.png"
+        },
+        {
+            "gameNameEn": "Young and Dangerous",
+            "gameID": "8a8f9776d24613f1f5f91e6053a078c4",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-MexicanChilli.png"
+        },
+        {
+            "gameNameEn": "Money Monster",
+            "gameID": "32b94e680d9fb12c7949cf6a59e12b8d",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/SlotsCaiShen.png"
+        },
+        {
+            "gameNameEn": "Evil Dragons",
+            "gameID": "a43fb24437cc772101826bcaede7f9ac",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-RisingMedusa.png"
+        },
+        {
+            "gameNameEn": "Treasure Tarot",
+            "gameID": "a23e8d46b48b8c00d7e2573922085e50",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-ThreeDragons.png"
+        },
+        {
+            "gameNameEn": "Egyptian Treasure",
+            "gameID": "ef720ad608c72d1ed6ac9c90646ab721",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-JurassicParknew.png"
+        },
+        {
+            "gameNameEn": "Kabuki Gold",
+            "gameID": "68ceb604717eee770009a7cb76c02d1e",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/SlotsYearsEve.png"
+        },
+        {
+            "gameNameEn": "Fortune Alchemy",
+            "gameID": "abc2dcbec0245edb46563c43f0f67a7d",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slotZodiac.png"
+        },
+        {
+            "gameNameEn": "Fengshen Yanyi",
+            "gameID": "d7e3d86898d4ed7d35444b003488a913",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-MoonlightWolves.png"
+        },
+        {
+            "gameNameEn": "Festival Lions",
+            "gameID": "e4c40222fa107e1570b3fbc4341b679f",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-Samba.png"
+        },
+        {
+            "gameNameEn": "Joan of Arc",
+            "gameID": "a3f3a761522704640de41eeb53cf962f",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-FuLuShou.png"
+        },
+        {
+            "gameNameEn": "Panda's Gold",
+            "gameID": "6ab5244c45c39fbdc3305d79245b9c30",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-Demoness.png"
+        },
+        {
+            "gameNameEn": "Koi Treasure",
+            "gameID": "546c9a51ea679e0d63a7754dade7e177",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-Miner.png"
+        },
+        {
+            "gameNameEn": "Chinese Zodiac",
+            "gameID": "14ae3fbaeafbee3a59468c0278d3558c",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-JurassicPark.png"
+        },
+        {
+            "gameNameEn": "Huluwa",
+            "gameID": "53ea0a02b499c9803eeef1ae774455f7",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/SuperFruitSlots.png"
+        },
+        {
+            "gameNameEn": "TanWanLanYue",
+            "gameID": "365cae8fdda38ad7b68469b5bcd1516f",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/SlotsShyLock.png"
+        },
+        {
+            "gameNameEn": "Touchdown Hottie",
+            "gameID": "a5ab7f04fefecd2db5ff3f47def5b6f6",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-west-cowboy.png"
+        },
+        {
+            "gameNameEn": "Snow White",
+            "gameID": "d858ce27f7244c878664b6c093e65b15",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-WitchyRiches.png"
+        },
+        {
+            "gameNameEn": "Lucky Combo",
+            "gameID": "1b7400e38eb9dc82f7d3d0fc22c68127",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-WuSong.png"
+        },
+        {
+            "gameNameEn": "Happy Jump",
+            "gameID": "f03b76b1303529ae3f70d173de89cd75",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-PussyCastle.png"
+        },
+        {
+            "gameNameEn": "The Living Dead",
+            "gameID": "0e14d2c5dd9d1d5fea9dba28929bcfa6",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-VegasTycoon.png"
+        },
+        {
+            "gameNameEn": "Bloody Kisses",
+            "gameID": "8f36a59c9fce16c7722b162e70777528",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-WesternDuel.png"
+        },
+        {
+            "gameNameEn": "Witch's Quest",
+            "gameID": "8ddc72d6a684dfe5158f0bb5852c8396",
+            "customGameType": 0,
+            "img": "https://ossimg.diuacting.com/DiuWin/gamelogo/G9/slots-VegasJourney.png"
+        }
+    ]
+}
